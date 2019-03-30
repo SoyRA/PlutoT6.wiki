@@ -19,7 +19,7 @@
 
 ## ¿Puedo usar PlutoT6 en la misma carpeta que mi juego de Steam?
 - Si, PlutoT6 no modifica ningún archivo del juego base.
-  - No, no hay riesgo de VAC, TAC ni nada.
+  - No, no hay riesgo de VAC, TAC ni nada. Salvo que pongas los DLC (sin haberlos comprado), en tal caso deberás crear una copia de tu juego dedicada a los DLC y PlutoT6.
 
 
 ## ¿Cómo puedo verificar mis archivos?
@@ -28,6 +28,10 @@
 
 ## ¿Hay Matchmaking, servidores dedicados o algo?
 - No hay Matchmaking, solamente Servidores Dedicados.
+
+
+## ¿Puedo usar el Modo Cine?
+- Lamentablemente, no es soportado en PlutoT6, así que no.
 
 
 ## ¿Debo abrir los Puertos?
@@ -46,8 +50,23 @@
   - En caso de que quieras hacer lo mismo, pero usando el [Servidor Dedicado](../wiki/Servidor), debes editar el **.bat** y reemplazar **localhost** con tu **IP** (por ejemplo, 192.168.1.100).
 
 
+## ¿Cuántos jugadores puedo tener en Zombis?
+- Se pueden hasta 8 máximo, pero cuando se llegan a 5 o más se congelarán los puntos en el HUD (no en el marcador pulsando TAB) y pueden haber otros fallos.
+  - Jugando con 4 o menos, no pasará nada.
+
+
+## ¿Puedo usar BOTS en servidores dedicados?
+- No, dado que crashean el servidor.
+
+
 ## Quiero crear una clase ¿en donde la debo hacer?
 - Los **Servidores Dedicados** utilizan las clases que hayas creado en **PUBLIC MATCH**.
+
+
+## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
+- Lamentablemente, los camuflajes del DLC 2 no están disponibles vía menú.
+  - Puedes usar programas externos como [PlutoT6 Camo Changer by KRG](https://cdn.discordapp.com/attachments/238256465138155520/548386314853154827/PlutoT6CamoChangerbyKRG.zip).
+- Para el resto, deberías de desbloquearlo jugando.
 
 
 ## ¿Cómo vuelvo a abrir el menú de PlutoT6?
