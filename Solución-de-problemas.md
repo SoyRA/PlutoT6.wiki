@@ -1,0 +1,34 @@
+## El punto de entrada del procedimiento AddDllDirectory no podía estar ubicado en la biblioteca de enlaces dinámicos KERNEL32.dll
+- Tener una copia desactualizada de Windows es una mala idea, instala todas las actualizaciones vía Windows Update y listo.
+
+
+## La ejecución del código no puede continuar porque no se encontró binkw32.dll. Reinstalar el programa puede solucionar este problema.
+- Verifica tu juego en [Steam](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos), porque ese archivo es parte del juego.
+  - O consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
+
+
+## La ejecución del código no puede continuar porque no se encontró D3DCompiler_47.dll. Reinstalar el programa puede solucionar este problema.
+- Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)
+
+
+## El juego se crashea cuando se une el quinto jugador en Origin
+- Origin solo soporta hasta 4 jugadores, cuando se une uno más se cerrará el juego con un error de GSC.
+
+
+## UI ERROR 5XXXX (por ejemplo: 58339)
+- Tu perfil está corrupto, deberías [abrir la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribir **resetStats** o eliminar tu carpeta **\tr6\player**
+  - Se perderá todo tu progreso, y nunca desbloquees clases extras.
+
+
+## EXE_CONFIGSTRINGMISMATCH
+- Te falta algún archivo DLC o tienes una copia pirata de mala calidad.
+  - Verifica tu juego en [Steam](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos) o consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
+
+
+## Estoy cargando un mapa y me salen cuadrados rojos/verdes
+- Te falta dicho mapa, descargalo o entra a otro.
+
+
+## Quiero conectar a un servidor y me aparece que fui desconectado!
+- Tu PC no es capaz de cargar el mapa a tiempo, así que sos expulsado del servidor.
+  - La única solución es que compres una PC mejor (o des con la forma de que puedas cargar más rápido el mapa).
