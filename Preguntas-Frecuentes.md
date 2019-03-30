@@ -63,6 +63,12 @@
 - Los **Servidores Dedicados** utilizan las clases que hayas creado en **PUBLIC MATCH**.
 
 
+## ¿Cómo puedo desbloquear todo?
+- Una vez abierto el juego, dale click una sola vez a **UNLOCK A LOT BUT NOT EVERYTHING (YET)** y listo.
+  - La otra es que abras la consola y escribas **unlockall**.
+    - Puede que debas jugar una partida completa (en un servidor dedicado) o en Public Match para que se guarde todo.
+
+
 ## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
 - Lamentablemente, los camuflajes del DLC 2 no están disponibles vía menú.
   - Puedes usar programas externos como [PlutoT6 Camo Changer by KRG](https://cdn.discordapp.com/attachments/238256465138155520/548386314853154827/PlutoT6CamoChangerbyKRG.zip).
