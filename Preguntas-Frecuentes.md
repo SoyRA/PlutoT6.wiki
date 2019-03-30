@@ -1,0 +1,59 @@
+## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
+- La última versión del juego en [Steam](https://store.steampowered.com/app/202970/)
+- Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
+  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (El que Plutonium ha recomendado usar)
+  - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
+  - [Google Drive](https://drive.google.com/file/d/1TLJlLzP8IEV-e6BoVd2VrRfyo7R0u7Qy/view) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
+
+
+## ¿Qué idiomas soporta PlutoT6?
+- Todos los idiomas son soportados mientras sean de la última versión de Steam.
+
+
+## ¿Necesito los DLCs?
+- No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
+  - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
+- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [Tienda T6 DLC](https://idtech3.tk/T6/Store.html), [T6 DLC Store](http://t6dlc.rf.gd/) ó [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent).
+  - Salvo Steam, los otros son para el juego en Inglés.
+
+
+## ¿Puedo usar PlutoT6 en la misma carpeta que mi juego de Steam?
+- Si, PlutoT6 no modifica ningún archivo del juego base.
+  - No, no hay riesgo de VAC, TAC ni nada.
+
+
+## ¿Cómo puedo verificar mis archivos?
+- Si o si, necesitas de Steam ([Verificar la integridad de los archivos del juego](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335) - [Borrar caché de descarga](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)).
+
+
+## ¿Hay Matchmaking, servidores dedicados o algo?
+- No hay Matchmaking, solamente Servidores Dedicados.
+
+
+## ¿Debo abrir los Puertos?
+- Si tienes problema para unirte a partidas (o que los demás se unan a la tuya):
+  - Abre el Puerto **4976** en **TCP** y **UDP**
+    - Puedes usar la consola externa y escribir **get net_port** para saber qué puerto se está usando realmente.
+
+
+## ¿Cómo puedo jugar en LAN?
+- El quien sea Host, debe iniciar el juego, darle a **CONTINUE TO MAIN MENU** y luego a **ONLINE**
+- Luego ir a **CUSTOM GAMES** y configurar todo como quiera; y darle a **START MATCH** cuando esté listo (si no sucede nada, [abre la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribe **xpartygo**)
+- Una vez que haya cargado el mapa, dile a tus amigos que abran el juego y desde la pantalla inicial (sin darle a continuar ni nada) [abran la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) para escribir **connect IP:Puerto** (por ejemplo, connect 192.168.1.100:4976).
+  - Si no saben que puerto, el host debe usar la consola externa y escribir **get net_port** para saber qué puerto se está usando realmente.
+- Listo, si todo va bien...podrán jugar. :P 
+- PD: Si pusieron un modo de juego que no admite BOTS (o se olvidaron de ponerlos) pueden usar el comando **spawnBot X** (donde X es un número del 1 al 18)
+  - En caso de que quieras hacer lo mismo, pero usando el [Servidor Dedicado](../wiki/Servidor), debes editar el **.bat** y reemplazar **localhost** con tu **IP** (por ejemplo, 192.168.1.100).
+
+
+## Quiero crear una clase ¿en donde la debo hacer?
+- Los **Servidores Dedicados** utilizan las clases que hayas creado en **PUBLIC MATCH**.
+
+
+## ¿Cómo vuelvo a abrir el menú de PlutoT6?
+- Vuelve a la pantalla principal (si no lo estas), y pulsa **ESC**.
+
+
+## ¿Cómo puedo unirme a un servidor protegido con contraseña?
+- Tienes que [abrir la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribir **password XXX** antes de conectarte al servidor.
+  - Por ejemplo: **password SRA** o **password "SJ SRA"**
