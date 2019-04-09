@@ -38,6 +38,7 @@
 - Si tienes problema para unirte a partidas (o que los demás se unan a la tuya):
   - Abre el Puerto **4976** en **TCP** y **UDP**
     - Puedes usar la consola externa y escribir **get net_port** para saber qué puerto se está usando realmente.
+  - Verifica que tu **t6rmp.exe** y **t6zm.exe** estén permitidos en el Firewall, y que no haya nada bloqueando el juego.
 
 
 ## ¿Cómo puedo jugar en LAN?
