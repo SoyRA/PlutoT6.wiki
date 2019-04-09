@@ -7,6 +7,7 @@
 
 ### Aviso
 - Deberás abrir el puerto (TCP y UDP) que uses con el comando **net_port**.
+- Si quieres verificar que tu servidor es visible para todos, entra [aquí](https://kerberos.plutonium.pw/servers) y busca tu servidor.
 - No es recomendado que tengas Cliente y Servidor en la misma carpeta.
 
 ## Proceso de Instalación
