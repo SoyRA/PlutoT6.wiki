@@ -32,3 +32,9 @@
 ## Quiero conectar a un servidor y me aparece que fui desconectado!
 - Tu PC no es capaz de cargar el mapa a tiempo, así que sos expulsado del servidor.
   - La única solución es que compres una PC mejor (o des con la forma de que puedas cargar más rápido el mapa).
+
+
+## No me aparece ningún servidor en la lista de servidores
+- Asegurate de estar usando la [última versión](../wiki/Cliente#proceso-de-instalación) de PlutoT6.
+- Asegurate de que puedes acceder a [este sitio](https://kerberos.plutonium.pw/servers).
+  - Si tienes la última versión, puedes acceder al sitio mencionado y en este te aparece un montón de texto (IP, Nombre, etc. de todos los servidores que hay), lee [esto](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos).
