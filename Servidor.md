@@ -13,7 +13,7 @@
 ## Proceso de Instalación
 Suponiendo que ya tienes una copia del juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
 
-1. Descargar el **[R353.zip](https://cache.plutonium.pw/r353.zip)** y luego el **[PlutoT6-Dedicated-Server-CFG.7z](https://mega.nz/#!V4U33AaJ!6oX2KUKfR9lAxElI6oMXIf-72waGnTdJgAaG8dPe6to)**
+1. Descargar el **[R353.zip](https://plutonium.pw/r353.zip)** y luego el **[PlutoT6-Dedicated-Server-CFG.7z](https://mega.nz/#!V4U33AaJ!6oX2KUKfR9lAxElI6oMXIf-72waGnTdJgAaG8dPe6to)**
 2. Extraer su contenido en la carpeta donde tienes CoD: BO II instalado (por ejemplo: C:\Juegos\CoD BO II)
 3. Editar los archivos **.bat** y **.cfg** según tus necesidades.
     - El **.bat** está en la carpeta principal, los **.cfg** a partir de **\tr6\data**
