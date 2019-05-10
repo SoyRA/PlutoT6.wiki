@@ -19,7 +19,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
 
-- Descargar el **[R353.zip](https://cache.plutonium.pw/r353.zip)**
+- Descargar el **[R353.zip](https://plutonium.pw/r353.zip)**
 - Extraer su contenido en la carpeta donde tienes CoD: BO II instalado (por ejemplo: C:\Juegos\CoD BO II)
 - Ejecutar el **t6rmp.exe** para el Modo Multijugador (MP) o el **t6rzm.exe** para el Modo Zombis (ZM)
 - [Abrir la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribir **name XXX** (por ejemplo: name GitHub)
