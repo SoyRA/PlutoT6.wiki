@@ -11,6 +11,16 @@
 - Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)
 
 
+## Failed to Load libcef
+- Verifica que tu carpeta de juego está almacenada en una ubicación correcta (como `C:\Juegos\CoD BO II`). Las áreas de usuario como Escritorio, Documentos y Descargas **NO** son las ubicaciones correctas para instalar Software.
+  - Y verifica de que en dicha ruta, no haya caracteres no ingleses o símbolos.
+
+
+## Could not load default asset
+- Si recibes este error significa que estás usando una versión obsoleta del juego (Skidrow / nosTEAM) o que tus archivos de juego están corruptos.
+  - La única solución es eliminar los archivos del juego y reinstalarlos utilizando archivos limpios (puedes leer [¿Qué versiones del juego puedo usar para jugar por PlutoT6?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)).
+
+
 ## El juego se crashea cuando se une el quinto jugador en Origin
 - Origin solo soporta hasta 4 jugadores, cuando se une uno más se cerrará el juego con un error de GSC.
 
