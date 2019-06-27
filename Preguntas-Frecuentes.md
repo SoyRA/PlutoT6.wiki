@@ -1,10 +1,10 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/202970/)
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
-  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (El que Plutonium ha recomendado usar)
   - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
   - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
     - [Mirror](https://drive.google.com/file/d/1TLJlLzP8IEV-e6BoVd2VrRfyo7R0u7Qy/view)
+  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6)
 
 
 ## ¿Qué idiomas soporta PlutoT6?
@@ -14,7 +14,7 @@
 ## ¿Necesito los DLCs?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
-- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [Tienda T6 DLC](https://idtech3.tk/CoD/T6/), [T6 DLC Store](http://t6dlc.rf.gd/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent) ó [Google Drive](https://drive.google.com/file/d/1mFZ7SSyHiZengmvZjnPCA-za1A5L6qKe/view)
+- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent), [Google Drive](https://drive.google.com/file/d/1mFZ7SSyHiZengmvZjnPCA-za1A5L6qKe/view), [T6 DLC Store](http://t6dlc.rf.gd/) ó [Tienda T6 DLC](https://idtech3.tk/CoD/T6/)
   - Salvo Steam, los otros son para el juego en Inglés.
 
 
