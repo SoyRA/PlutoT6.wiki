@@ -14,7 +14,7 @@
 ## ¿Necesito los DLCs?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
-- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [Tienda T6 DLC](https://idtech3.tk/T6/Store.html), [T6 DLC Store](http://t6dlc.rf.gd/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent) ó [Google Drive](https://drive.google.com/file/d/1mFZ7SSyHiZengmvZjnPCA-za1A5L6qKe/view)
+- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [Tienda T6 DLC](https://idtech3.tk/CoD/T6/), [T6 DLC Store](http://t6dlc.rf.gd/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent) ó [Google Drive](https://drive.google.com/file/d/1mFZ7SSyHiZengmvZjnPCA-za1A5L6qKe/view)
   - Salvo Steam, los otros son para el juego en Inglés.
 
 
