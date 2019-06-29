@@ -208,5 +208,4 @@ zone\english\en_zm_transit.ff
 localization_mp.txt
 localization_zm.txt
 binkw32.dll
-steam_api.dll
 ```
