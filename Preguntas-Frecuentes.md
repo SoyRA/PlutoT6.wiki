@@ -4,7 +4,8 @@
   - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
   - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
     - [Mirror](https://drive.google.com/file/d/1TLJlLzP8IEV-e6BoVd2VrRfyo7R0u7Qy/view)
-  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6)
+  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (Juego completo con DLCs, pero solo compatible en Inglés y Ruso)
+  - [Google Drive](https://drive.google.com/file/d/1_L8-pjQmj-s6paSc78JqezVMgPNvq6mR/view) (Juego completo con DLCs, solo en Español, y PlutoT6 ya incluido)
 
 
 ## ¿Qué idiomas soporta PlutoT6?
