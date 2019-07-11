@@ -39,9 +39,10 @@
 - Te falta dicho mapa, descargalo o entra a otro.
 
 
-## Quiero conectar a un servidor y me aparece que fui desconectado!
-- Tu PC no es capaz de cargar el mapa a tiempo, así que sos expulsado del servidor.
-  - La única solución es que compres una PC mejor (o des con la forma de que puedas cargar más rápido el mapa).
+## Quiero conectar a un servidor y me aparece que fui desconectado! (Server Disconnected - Timed Out)
+- Tu PC no es capaz de cargar el mapa a tiempo, así que sos expulsado del servidor. La única solución es que compres una PC mejor (o des con la forma de que puedas cargar más rápido el mapa).
+  - Cliente: Puedes probar en poner `cl_connectionAttempts 50` en la consola.
+  - Servidor: Puedes probar en aumentar el `sv_connectTimeout`...pero puede generar inestabilidad.
 
 
 ## No me aparece ningún servidor en la lista de servidores
