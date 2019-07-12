@@ -1,11 +1,11 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/202970/)
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
-  - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
-  - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo con DLCs, solo en Inglés, y PlutoT6 ya incluido)
+  - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
+  - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
     - [Mirror](https://drive.google.com/file/d/1TLJlLzP8IEV-e6BoVd2VrRfyo7R0u7Qy/view)
   - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (Juego completo con DLCs, pero solo compatible en Inglés y Ruso)
-  - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) (Juego completo con DLCs, solo en Español, y PlutoT6 ya incluido)
+  - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Español, y PlutoT6 ya incluido)
 
 
 ## ¿Qué idiomas soporta PlutoT6?
