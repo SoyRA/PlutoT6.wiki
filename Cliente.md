@@ -9,6 +9,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
   - [.NET Framework 4.0](https://www.microsoft.com/en-US/download/details.aspx?id=17718)
   - [Visual C++ Redistributable 2012](https://www.microsoft.com/en-US/download/details.aspx?id=30679)
 - Permitir **t6rmp.exe** y **t6rzm.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso)
+- Permitir **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender)
 - Leer todo para no cometer errores
 
 ### Aviso
