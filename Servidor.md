@@ -3,6 +3,7 @@
 - Tener habilitada la opción de **[Ver la Extensión de los Archivos](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=27)**
 - Abrir los puertos necesarios en tu Cable-Módem / Router (deberás buscar como hacerlo, algo como "Linksys E900 abrir puertos"...donde Linksys E900 sería el nombre de tu Router).
 - Permitir **t6rmp.exe** y **t6rzm.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
+- Permitir **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender)
 - Leer todo para no cometer errores (preferiblemente, leer antes de hacer).
 
 ### Aviso
