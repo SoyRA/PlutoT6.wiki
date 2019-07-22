@@ -21,6 +21,14 @@
   - La única solución es eliminar los archivos del juego y reinstalarlos utilizando archivos limpios (puedes leer [¿Qué versiones del juego puedo usar para jugar por PlutoT6?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)).
 
 
+## Authentication error: Unknown error. / Game will run in offline mode.
+- **Opción A**
+  - Plutonium se encuentra caído, visita su Discord para saber si va volver o que. :P 
+- **Opción B**
+  - Algo está bloqueando la conexión, verifique que el Firewall y el Antivirus no estén bloqueando el juego.
+    - El problema puede pasar por el Router, tu ISP, etc. No hay mucho que pueda decirte, solo sabes que algo le impide a PlutoT6 acceder a Internet.
+
+
 ## El juego se crashea cuando se une el quinto jugador en Origin
 - Origin solo soporta hasta 4 jugadores, cuando se une uno más se cerrará el juego con un error de GSC.
 
