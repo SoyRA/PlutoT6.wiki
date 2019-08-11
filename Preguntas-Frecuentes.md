@@ -37,6 +37,9 @@
 
 
 ## ¿Cómo puedo cambiar mi nombre?
+- **Aviso**
+  - Es recomendable que pongas un nombre de 4 o más caracteres de largo para evitar problemas.
+  - No uses caracteres especiales, tu nombre puede ser alfanumérico, con espacios, con color y con caracteres ASCII.
 - **Opción A**
   - Abre el juego y espera a que termine de cargar la XUI (el menú de PlutoT6, básicamente).
   - [Abre la consola](#c%C3%B3mo-puedo-abrir-la-consola).
