@@ -77,7 +77,7 @@
   - El mundo podrá ver y conectar a tu servidor, pero tu (y cualquiera en tu red) no. En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](#cómo-puedo-abrir-la-consola) (oh sí, suponiendo que el puerto de tu servidor es 4976).
 
 
-## ¿Cómo puedo jugar en LAN?
+## ¿Cómo puedo crear una partida (LAN o Internet) sin un servidor dedicado?
 - El quien sea Host, debe iniciar el juego, darle a **CONTINUE TO MAIN MENU** y luego a **ONLINE**
 - Luego ir a **CUSTOM GAMES** y configurar todo como quiera; y darle a **START MATCH** cuando esté listo (si no sucede nada, [abre la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribe **xpartygo**)
 - Una vez que haya cargado el mapa, dile a tus amigos que abran el juego y desde la pantalla inicial (sin darle a continuar ni nada) [abran la consola](#c%C3%B3mo-puedo-abrir-la-consola) para escribir **connect IP:Puerto** (por ejemplo, connect 192.168.1.100:4976).
