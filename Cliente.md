@@ -24,5 +24,6 @@ Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar 
 - Extraer su contenido en la carpeta donde tienes CoD: BO II instalado (por ejemplo: C:\Juegos\CoD BO II)
 - Ejecutar el **t6rmp.exe** para el Modo Multijugador (MP) o el **t6rzm.exe** para el Modo Zombis (ZM)
 - [Abrir la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribir **name XXX** (por ejemplo: name GitHub)
+  - Si necesitas más información puedes leer [¿Cómo puedo abrir la consola?](../wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-abrir-la-consola) y [¿Cómo puedo cambiar mi nombre?](../wiki/Preguntas-Frecuentes#cómo-puedo-cambiar-mi-nombre)
   - Es importante ponerte un nombre, usar el predeterminado causará error a la hora de jugar en servidores dedicados.
 - Listo, disfrutar del juego.
