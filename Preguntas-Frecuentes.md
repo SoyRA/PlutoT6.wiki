@@ -75,6 +75,8 @@
 # ¿Por qué no puedo ver mi propio servidor?
 - Suponiendo que lo hiciste en tu propia casa, que en la consola del mismo te aparece `Sending heartbeat...` y ves tu servidor en [este enlace](https://kerberos.plutonium.pw/servers), es que tu Cable-Módem / Router no tiene soporte para **NAT Loopback**.
   - El mundo podrá ver y conectar a tu servidor, pero tu (y cualquiera en tu red) no. En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](#cómo-puedo-abrir-la-consola) (oh sí, suponiendo que el puerto de tu servidor es 4976).
+- En caso contrario, donde ni tu ni nadie puede ver ni conectar al servidor, deberás de verificar la configuración del mismo, de los puertos que has abierto, etc.
+  No puedo explicarte todas las opciones posibles, quizás [esto](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) te ayude en algo.
 
 
 ## ¿Cómo puedo crear una partida (LAN o Internet) sin un servidor dedicado?
