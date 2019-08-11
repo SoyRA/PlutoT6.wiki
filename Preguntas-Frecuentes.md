@@ -50,7 +50,7 @@
   - Escribe `name XXX` (por ejemplo: `name GitHub` y pulsa la tecla <kbd>Entrar</kbd>.
 - **Opción C**
   - Asegurate de tener el juego cerrado.
-  - Ve a la carpeta **.\t6r\player** y abre el archivo **user.name** con algún editor de texto.
+  - Ve a la carpeta **.\t6r\player** y abre el archivo **user.name** con algún programa como [Notepad++](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=25)
   - Modifica la primer (y única) línea con el nombre que quieres tener.
     - No agregues ninguna línea nueva!
   - Guarda el archivo.
@@ -72,10 +72,15 @@
   - Verifica que tu **t6rmp.exe** y **t6zm.exe** estén permitidos en el Firewall, y que no haya nada bloqueando el juego.
 
 
+# ¿Por qué no puedo ver mi propio servidor?
+- Suponiendo que lo hiciste en tu propia casa, que en la consola del mismo te aparece `Sending heartbeat...` y ves tu servidor en [este enlace](https://kerberos.plutonium.pw/servers), es que tu Cable-Módem / Router no tiene soporte para **NAT Loopback**.
+  - El mundo podrá ver y conectar a tu servidor, pero tu (y cualquiera en tu red) no. En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](#cómo-puedo-abrir-la-consola) (oh sí, suponiendo que el puerto de tu servidor es 4976).
+
+
 ## ¿Cómo puedo jugar en LAN?
 - El quien sea Host, debe iniciar el juego, darle a **CONTINUE TO MAIN MENU** y luego a **ONLINE**
-- Luego ir a **CUSTOM GAMES** y configurar todo como quiera; y darle a **START MATCH** cuando esté listo (si no sucede nada, [abre la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribe **xpartygo**)
-- Una vez que haya cargado el mapa, dile a tus amigos que abran el juego y desde la pantalla inicial (sin darle a continuar ni nada) [abran la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) para escribir **connect IP:Puerto** (por ejemplo, connect 192.168.1.100:4976).
+- Luego ir a **CUSTOM GAMES** y configurar todo como quiera; y darle a **START MATCH** cuando esté listo (si no sucede nada, [abre la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribe **xpartygo**)
+- Una vez que haya cargado el mapa, dile a tus amigos que abran el juego y desde la pantalla inicial (sin darle a continuar ni nada) [abran la consola](#c%C3%B3mo-puedo-abrir-la-consola) para escribir **connect IP:Puerto** (por ejemplo, connect 192.168.1.100:4976).
   - Si no saben que puerto, el host debe usar la consola externa y escribir **get net_port** para saber qué puerto se está usando realmente.
 - Listo, si todo va bien...podrán jugar. :P 
 - PD: Si pusieron un modo de juego que no admite BOTS (o se olvidaron de ponerlos) pueden usar el comando **spawnBot X** (donde X es un número del 1 al 18)
@@ -112,5 +117,5 @@
 
 
 ## ¿Cómo puedo unirme a un servidor protegido con contraseña?
-- Tienes que [abrir la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribir **password XXX** antes de conectarte al servidor.
+- Tienes que [abrir la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribir **password XXX** antes de conectarte al servidor.
   - Por ejemplo: **password SRA** o **password "SJ SRA"**
