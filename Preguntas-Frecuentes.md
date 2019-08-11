@@ -28,6 +28,32 @@
 - Si o si, necesitas de Steam ([Verificar la integridad de los archivos del juego](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335) - [Borrar caché de descarga](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)).
 
 
+## ¿Cómo puedo abrir la consola?
+- Una vez que hayas abierto el juego y haya terminado de cargar la XUI (el menú de PlutoT6, básicamente):
+  - Pulsa la tecla <kbd>^</kbd> si tu teclado es QWERTZ.
+  - Pulsa la tecla <kbd>~</kbd> si tu teclado es QWERTY (US).
+  - Pulsa la tecla <kbd>'</kbd> si tu teclado es QWERTY (UK).
+    - En la mayoría de teclados, es [la tecla arriba del TAB / debajo del ESC](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg). :P 
+
+
+## ¿Cómo puedo cambiar mi nombre?
+- **Opción A**
+  - Abre el juego y espera a que termine de cargar la XUI (el menú de PlutoT6, básicamente).
+  - [Abre la consola](#c%C3%B3mo-puedo-abrir-la-consola).
+  - Escribe `name XXX` (por ejemplo: `name GitHub` y pulsa la tecla <kbd>Entrar</kbd>.
+- **Opción B**
+  - Abre el juego y espera a que termine de cargar la XUI (el menú de PlutoT6, básicamente).
+  - Presiona <kbd>ALT</kbd> + <kbd>TAB</kbd> y selecciona la **Consola Externa**
+  - Escribe `name XXX` (por ejemplo: `name GitHub` y pulsa la tecla <kbd>Entrar</kbd>.
+- **Opción C**
+  - Asegurate de tener el juego cerrado.
+  - Ve a la carpeta **.\t6r\player** y abre el archivo **user.name** con algún editor de texto.
+  - Modifica la primer (y única) línea con el nombre que quieres tener.
+    - No agregues ninguna línea nueva!
+  - Guarda el archivo.
+  - Inicia el juego.
+
+
 ## ¿Hay Matchmaking, servidores dedicados o algo?
 - No hay Matchmaking, solamente Servidores Dedicados.
 
