@@ -1,3 +1,11 @@
+## Fallos Conocidos
+- **[MP]** "Desbloquear todo" no desbloquea todo (todavía).
+- **[MP]** El Ping no se muestra correctamente en el Marcador.
+- **[MP]** Faltan iconos de Rango en el Marcador.
+- **[MP]** Los Emblemas Personalizados no funcionan.
+- **[ZM]** El HUD no funciona en servidores con más de 4 jugadores.
+
+
 ## El punto de entrada del procedimiento AddDllDirectory no podía estar ubicado en la biblioteca de enlaces dinámicos KERNEL32.dll
 - Tener una copia desactualizada de Windows es una mala idea, instala todas las actualizaciones vía Windows Update y listo.
 
