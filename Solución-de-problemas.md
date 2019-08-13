@@ -41,6 +41,12 @@
 - Origin solo soporta hasta 4 jugadores, cuando se une uno más se cerrará el juego con un error de GSC.
 
 
+## Me aparece este error al iniciar mi Servidor Dedicado de Zombis: 8 script error(s) / 2 script error(s)
+- Algunos mapas/modos de Zombis no son soportados en el modo de Servidor Dedicado, dado que requieren una actualización por parte de Plutonium.
+  - Es probable que hayas visto algún que otro servidor dedicado en "Green Run -> Town -> Survival", pero es porque el creador de dicho servidor ha hallado la forma de hacerlo funcionar (y no comparten la forma de hacerlo, porque puede ser peligroso en las manos equivocadas).
+    - Si quieres una lista de los "mapas/modos no soportados" puedes leer esto: [Codes for ZM maps](https://github.com/xerxes-at/T6ServerConfigs/issues/2)
+
+
 ## UI ERROR 5XXXX (por ejemplo: 58339)
 - Tu perfil está corrupto, deberías [abrir la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribir **resetStats** o eliminar tu carpeta **\tr6\player**
   - Se perderá todo tu progreso, y nunca desbloquees clases extras.
