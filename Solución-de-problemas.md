@@ -24,6 +24,13 @@
   - Y verifica de que en dicha ruta, no haya caracteres no ingleses o símbolos.
 
 
+## La ejecución del código no puede continuar porque no se encontró t6r/t6r.dll. Reinstalar el programa puede solucionar este problema.
+- Debes permitir el archivo **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender).
+  - Busca en Google como hacerlo, dado que cada AV puede ser diferente. e,e
+- Verifica que tienes el archivo **t6r.dll** dentro de la carpeta **t6r**.
+  - En caso de no tenerlo, vuelve a [descargar e instalar PlutoT6](../wiki/Cliente).
+
+
 ## Could not load default asset
 - Si recibes este error significa que estás usando una versión obsoleta del juego (Skidrow / nosTEAM) o que tus archivos de juego están corruptos.
   - La única solución es eliminar los archivos del juego y reinstalarlos utilizando archivos limpios (puedes leer [¿Qué versiones del juego puedo usar para jugar por PlutoT6?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)).
