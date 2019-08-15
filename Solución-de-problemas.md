@@ -19,16 +19,16 @@
 - Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)
 
 
-## Failed to Load libcef
-- Verifica que tu carpeta de juego está almacenada en una ubicación correcta (como `C:\Juegos\CoD BO II`). Las áreas de usuario como Escritorio, Documentos y Descargas **NO** son las ubicaciones correctas para instalar Software.
-  - Y verifica de que en dicha ruta, no haya caracteres no ingleses o símbolos.
-
-
 ## La ejecución del código no puede continuar porque no se encontró t6r/t6r.dll. Reinstalar el programa puede solucionar este problema.
 - Debes permitir el archivo **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender).
   - Busca en Google como hacerlo, dado que cada AV puede ser diferente. e,e
 - Verifica que tienes el archivo **t6r.dll** dentro de la carpeta **t6r**.
   - En caso de no tenerlo, vuelve a [descargar e instalar PlutoT6](../wiki/Cliente).
+
+
+## Failed to Load libcef
+- Verifica que tu carpeta de juego está almacenada en una ubicación correcta (como `C:\Juegos\CoD BO II`). Las áreas de usuario como Escritorio, Documentos y Descargas **NO** son las ubicaciones correctas para instalar Software.
+  - Y verifica de que en dicha ruta, no haya caracteres no ingleses o símbolos.
 
 
 ## Could not load default asset
