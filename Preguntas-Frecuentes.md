@@ -89,6 +89,26 @@
   - En caso de que quieras hacer lo mismo, pero usando el [Servidor Dedicado](../wiki/Servidor), debes editar el **.bat** y reemplazar **localhost** con tu **IP** (por ejemplo, 192.168.1.100).
 
 
+## ¿Cómo puedo jugar Sin Internet / Offline?
+- **Cliente**
+  - Crea un acceso directo del **t6rzm.exe** y **t6rmp.exe**
+    - Editarás de la misma forma ambos archivos!
+  - Dale click derecho al acceso directo creado, luego click en **Propiedades** y en la pestaña **Acceso directo** agrega esto al final de **Destino**: `-offline`
+    - Por ejemplo: `"C:\Juegos\CoD BO II\t6rmp.exe" -offline`
+  - Dale click en **Aplicar**, luego en **Aceptar** y listo.
+    - Si PlutoT6 esta caido, o no puedes establecer conexión con Plutonium, se iniciará automáticamente en Modo Offline (sin necesidad de usar el parámetro `-offline`).
+- **Servidor**
+  - Ve a **.\t6r\data** y edita tu CFG (por ejemplo: **MP-Dedicated-Server.cfg**).
+  - Edita el valor del comando `sv_offline` para ponerlo en `"1"`:
+```c
+// Offline Mode
+// "0" - Online Mode
+// "1" - Offline Mode (useful for LANs or in the case we get shut down)
+sv_offline "1"
+```
+  - Guarda el archivo y luego inicia tu Servidor Dedicado.
+
+
 ## ¿Cuántos jugadores puedo tener en Zombis?
 - Se pueden hasta 8 máximo, pero cuando se llegan a 5 o más se congelarán los puntos en el HUD (no en el marcador pulsando TAB) y pueden haber otros fallos.
   - Jugando con 4 o menos, no pasará nada.
