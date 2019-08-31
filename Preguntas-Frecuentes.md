@@ -25,7 +25,8 @@
 
 
 ## ¿Cómo puedo verificar mis archivos?
-- Si o si, necesitas de Steam ([Verificar la integridad de los archivos del juego](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335) - [Borrar caché de descarga](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)).
+- Para cualquier idioma, necesitas de Steam ([Verificar la integridad de los archivos del juego](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335) - [Borrar caché de descarga](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)).
+- Si tienes el juego en Inglés, puedes usar el [Verify Tool](https://awog.at/t/69).
 
 
 ## ¿Cómo puedo abrir la consola?
