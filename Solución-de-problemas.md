@@ -16,7 +16,8 @@
 
 
 ## La ejecución del código no puede continuar porque no se encontró D3DCompiler_47.dll. Reinstalar el programa puede solucionar este problema.
-- Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)
+- Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35).
+  - Si el error persiste, y estas en Windows 7, descarga la [Actualización para Windows 7 (KB4019990)](https://www.catalog.update.microsoft.com/Search.aspx?q=KB4019990) correspondiente a tu arquitectura (x86 o x64).
 
 
 ## La ejecución del código no puede continuar porque no se encontró t6r/t6r.dll. Reinstalar el programa puede solucionar este problema.
