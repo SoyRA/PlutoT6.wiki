@@ -1,13 +1,13 @@
 ## Requisitos
 - Tener descargado e instalado programas como **[WinRAR](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=13&t=29)** y **[Notepad++](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=25)**
 - Tener habilitada la opción de **[Ver la Extensión de los Archivos](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=27)**
-- Abrir los puertos necesarios en tu Cable-Módem / Router (deberás buscar como hacerlo, algo como "Linksys E900 abrir puertos"...donde Linksys E900 sería el nombre de tu Router).
+- [Abrir los puertos](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
 - Permitir **t6rmp.exe** y **t6rzm.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
 - Permitir **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender)
 - Leer todo para no cometer errores (preferiblemente, leer antes de hacer).
 
 ### Aviso
-- Deberás abrir el puerto (TCP y UDP) que uses con el comando **net_port**.
+- Deberás [abrir el puerto](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) (TCP y UDP) que uses con el comando **net_port**.
 - Puede que te interese leer [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor)
 - No es recomendado que tengas Cliente y Servidor en la misma carpeta.
 
