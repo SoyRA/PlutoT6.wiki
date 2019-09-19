@@ -60,6 +60,11 @@
   - Se perderá todo tu progreso, y nunca desbloquees clases extras.
 
 
+## Missing config file "default_mp.cfg" during initiliazation. May need to add to code_pre_gfx.
+- Tus archivos del juego están en mal estado.
+  - Verifica tu juego en [Steam](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos) o consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
+
+
 ## EXE_CONFIGSTRINGMISMATCH
 - Te falta algún archivo DLC o tienes una copia pirata de mala calidad.
   - Verifica tu juego en [Steam](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos) o consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
