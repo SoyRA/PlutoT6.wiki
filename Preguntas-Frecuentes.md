@@ -6,6 +6,8 @@
     - [Mirror](https://drive.google.com/file/d/1TLJlLzP8IEV-e6BoVd2VrRfyo7R0u7Qy/view)
   - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (Juego completo con DLCs, pero solo compatible en Inglés y Ruso)
   - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Español, y PlutoT6 ya incluido)
+  - [Google Drive](https://drive.google.com/file/d/1hh8U6D682TnFbsBkFUjDSMODP96p4Ud1/view) (Juego completo (solo SP, sin ZM y MP), en Español, y Crack ya incluido)
+    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa).
 
 
 ## ¿Qué idiomas soporta PlutoT6?
