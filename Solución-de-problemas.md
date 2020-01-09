@@ -84,3 +84,11 @@
 - Asegurate de estar usando la [última versión](../wiki/Cliente#proceso-de-instalación) de PlutoT6.
 - Asegurate de que puedes acceder a [este sitio](https://kerberos.plutonium.pw/servers).
   - Si tienes la última versión, puedes acceder al sitio mencionado y en este te aparece un montón de texto (IP, Nombre, etc. de todos los servidores que hay), lee [esto](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos).
+
+
+## Mi juego funciona, pero no tiene sonido
+- Ve a **Opciones** -> **Ajustes** -> **Sonido** y verifica que **Dispositivo de sonido** esté usando el que corresponda.
+  - Además de que tengas el **Volumen de efectos** y **Volumen general** al máximo (solo para probar). No olvides de darle a **Prueba del sistema** para saber si tienes sonido o no.
+- En caso de que lo anterior no funcione, cierra el juego y descarga el [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view) (a menos que tengas la carpeta **Redist** en tu juego), extraelo y ejecuta el `DXSETUP.exe` para instalar el **DirectX**.
+  - Si quieres, también puedes aprovechar y ejecutar el `vcredist_x86.exe` para instalar el **Visual C++ Redistributable 2012** (que es requerido por el juego).
+    - Una vez instalados ambos, ya debería de funcionar todo sin problemas (quizás debas volver a verificar los ajustes de sonido).
