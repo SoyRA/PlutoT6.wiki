@@ -1,6 +1,9 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/202970/)
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
+  - **AVISO** - Los enlaces que tenga PlutoT6 ya incluido, pueden contener una versión vieja del mismo. Todos los archivos te servirán, pero quizás debas actualizar manualmente el PlutoT6 [leyendo acá](../wiki/Cliente).
+  - [Piry](https://piry.plutonium.pw/piry.exe) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
+    - Te recomiendo entrar al Discord de Plutonium y leer el canal **#readme** para tener más info.
   - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
   - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
     - [Mirror](https://drive.google.com/file/d/1TLJlLzP8IEV-e6BoVd2VrRfyo7R0u7Qy/view)
