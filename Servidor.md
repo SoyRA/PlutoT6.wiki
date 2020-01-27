@@ -9,6 +9,8 @@
 ### Aviso
 - Deberás [abrir el puerto](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) (UDP) que uses con el comando **net_port**.
 - Puede que te interese leer [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor)
+- Si quieres cargar scripts CGS personalizados, puedes leer [Loading Custom GSC Scripts on Dedicated Servers](https://forum.awog.at/topic/96/loading-custom-gsc-scripts-on-dedicated-servers-for-plutonium-t6).
+- Si quieres una guía más completa / detallada, puedes leer [Dedicated Server Set-up Guide](https://forum.awog.at/topic/32/plutot6-server-set-up-guide).
 - No es recomendado que tengas Cliente y Servidor en la misma carpeta.
 - Puedes [crear una partida privada](../wiki/Preguntas-Frecuentes#cómo-puedo-crear-una-partida-lan-o-internet-sin-un-servidor-dedicado) en vez de hacer un servidor dedicado, en caso de querer jugar con tus amigos y eso.
 
