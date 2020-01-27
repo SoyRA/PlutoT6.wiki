@@ -137,8 +137,9 @@ sv_offline "1"
 
 ## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
 - Lamentablemente, los camuflajes del DLC 2 no están disponibles vía menú.
-  - Puedes usar programas externos como [PlutoT6 Camo Changer by KRG](https://cdn.discordapp.com/attachments/238256465138155520/548386314853154827/PlutoT6CamoChangerbyKRG.zip).
-- Para el resto, deberías de desbloquearlo jugando.
+  - Puedes usar [Redacted](https://redacted.se/) para ponerte los camuflajes del DLC 2 y luego pasarlos a PlutoT6 leyendo [How to get DLC 2/Diamond Camo](https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6).
+    - Anteriormente has leído sobre usar programas externos como _PlutoT6 Camo Changer by KRG_ pero te recomiendo no usarlo, dado que puede ser detectado como cheat y serás expulsado permanentemente de los servidores (debido a que editan la memoria como si fuera WH, Aimbot, etc.).
+- Para el resto, deberías de desbloquearlo jugando (o leyendo el enlace de arriba). :P 
 
 
 ## ¿Cómo vuelvo a abrir el menú de PlutoT6?
