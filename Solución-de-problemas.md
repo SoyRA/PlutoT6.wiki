@@ -20,6 +20,10 @@
   - Si el error persiste, y estas en Windows 7, descarga la [Actualización para Windows 7 (KB4019990)](https://www.catalog.update.microsoft.com/Search.aspx?q=KB4019990) correspondiente a tu arquitectura (x86 o x64).
 
 
+## La ejecución del código no puede continuar porque no se encontró XINPUT1_3.dll. Reinstalar el programa puede solucionar este problema.
+- Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35).
+
+
 ## La ejecución del código no puede continuar porque no se encontró t6r/t6r.dll. Reinstalar el programa puede solucionar este problema.
 - Debes permitir el archivo **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender).
   - Busca en Google como hacerlo, dado que cada AV puede ser diferente. e,e
@@ -35,6 +39,11 @@
 ## Could not load default asset
 - Si recibes este error significa que estás usando una versión obsoleta del juego (Skidrow / nosTEAM) o que tus archivos de juego están corruptos.
   - La única solución es eliminar los archivos del juego y reinstalarlos utilizando archivos limpios (puedes leer [¿Qué versiones del juego puedo usar para jugar por PlutoT6?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)).
+
+
+## Menú principal vació, sin texto o pantalla en gris.
+- Esto puede ocurrir porque la ruta del juego es muy larga (o contiene caracteres especiales).
+  - Te recomiendo mover tu juego a `C:\Juegos\CoD BO II`
 
 
 ## Authentication error: Unknown error. / Game will run in offline mode.
