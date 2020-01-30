@@ -48,7 +48,7 @@
 
 ## Authentication error: Unknown error. / Game will run in offline mode.
 - **Opción A**
-  - Verifica que estás usando la última versión de Plutonium, ya sea visitando [Descargar e Instalar PlutoT6 en el Cliente](../wiki/Cliente) / [Descargar e Instalar PlutoT6 en el Servidor](../wiki/Servidor) como en el [Discord de Plutonium](../blob/master/README.md#enlaces-de-plutonium)
+  - Verifica que estás usando la última versión de Plutonium, ya sea visitando [Descargar e Instalar PlutoT6 en el Cliente](../wiki/Cliente) / [Descargar e Instalar PlutoT6 en el Servidor](../wiki/Servidor) como en el [Discord de Plutonium](../#enlaces-de-plutonium)
 - **Opción B**
   - Plutonium se encuentra caído, visita su Discord para saber si va volver o que. :P 
 - **Opción C**
