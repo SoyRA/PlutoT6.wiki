@@ -6,7 +6,6 @@
     - Te recomiendo entrar al Discord de Plutonium y leer el canal **#readme** para tener más info.
   - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
   - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
-    - [Mirror](https://drive.google.com/file/d/1TLJlLzP8IEV-e6BoVd2VrRfyo7R0u7Qy/view)
   - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (Juego completo con DLCs, pero solo compatible en Inglés y Ruso)
   - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Español, y PlutoT6 ya incluido)
     - Puedes agregar la carpeta **redist** y **Soundtrack** si te interesa: [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view) - [T6-Soundtrack.7z](https://drive.google.com/file/d/1CqAhm7IkgNgTjvra94pZjdtboC_vOqq9/view)
@@ -21,7 +20,7 @@
 ## ¿Necesito los DLCs?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
-- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent), [Google Drive](https://drive.google.com/file/d/1mFZ7SSyHiZengmvZjnPCA-za1A5L6qKe/view), [T6 DLC Store](http://t6dlc.rf.gd/) ó [Tienda T6 DLC](https://idtech3.tk/CoD/T6/)
+- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent), [T6 DLC Store](http://t6dlc.rf.gd/) ó [Tienda T6 DLC](https://idtech3.tk/CoD/T6/)
   - Salvo Steam, los otros son para el juego en Inglés.
 
 
