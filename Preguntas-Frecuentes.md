@@ -8,9 +8,9 @@
   - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
   - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (Juego completo con DLCs, pero solo compatible en Inglés y Ruso)
   - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Español, y PlutoT6 ya incluido)
-    - Puedes agregar la carpeta **redist** y **Soundtrack** si te interesa: [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view) - [T6-Soundtrack.7z](https://drive.google.com/file/d/1CqAhm7IkgNgTjvra94pZjdtboC_vOqq9/view)
+    - Puedes agregar la carpeta **Soundtrack** si te interesa: [T6-Soundtrack.7z](https://drive.google.com/file/d/1CqAhm7IkgNgTjvra94pZjdtboC_vOqq9/view)
   - [Google Drive](https://drive.google.com/file/d/1hh8U6D682TnFbsBkFUjDSMODP96p4Ud1/view) (Juego completo (solo SP, sin ZM y MP), en Español, y Crack ya incluido)
-    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa).
+    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa). Puedes agregar la carpeta **redist** si te interesa (o si no vas a bajar el ZM / MP del enlace de arriba): [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view)
 
 
 ## ¿Qué idiomas soporta PlutoT6?
