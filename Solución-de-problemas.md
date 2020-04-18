@@ -56,6 +56,11 @@
     - El problema puede pasar por el Router, tu ISP, etc. No hay mucho que pueda decirte, solo sabes que algo le impide a PlutoT6 acceder a Internet.
 
 
+## Could not authenticate to Plutonium!
+- Vos y el Servidor están en [Modo Offline](../wiki/Preguntas-Frecuentes#cómo-puedo-jugar-sin-internet--offline).
+  - **ZM** : Si tienes el juego abierto por más de 30 minutos, tendrás este error (reinicia el juego y listo).
+
+
 ## El juego se crashea cuando se une el quinto jugador en Origin
 - Origin solo soporta hasta 4 jugadores, cuando se une uno más se cerrará el juego con un error de GSC.
 
