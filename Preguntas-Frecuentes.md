@@ -1,20 +1,26 @@
+## ¿Donde puedo descargar la última versión de PlutoT6?
+- Descarga el **[Piry](https://piry.plutonium.pw/piry.exe)** para obtener siempre la última versión, solo si tienes el juego en Inglés.
+  - Para el resto de idiomas, aquí la última versión: **[r372.zip](https://fastcache.plutonium.pw/r372.zip)**.
+
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
-- La última versión del juego en [Steam](https://store.steampowered.com/app/202970/)
+- La última versión del juego en [Steam](https://store.steampowered.com/app/202970/).
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
-  - **AVISO** - Los enlaces que tenga PlutoT6 ya incluido, pueden contener una versión vieja del mismo. Todos los archivos te servirán, pero quizás debas actualizar manualmente el PlutoT6 [leyendo acá](../wiki/Cliente).
-  - [Piry](https://piry.plutonium.pw/piry.exe) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
-    - Te recomiendo entrar al Discord de Plutonium y leer el canal **#readme** para tener más info.
-  - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
-  - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Inglés, y PlutoT6 ya incluido)
-  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) (Juego completo con DLCs, pero solo compatible en Inglés y Ruso)
-  - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Español, y PlutoT6 ya incluido)
-    - Puedes agregar la carpeta **Soundtrack** si te interesa: [T6-Soundtrack.7z](https://drive.google.com/file/d/1CqAhm7IkgNgTjvra94pZjdtboC_vOqq9/view)
-  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWquT7YRYgtHgp0I-7q0qAwByboMWZN7VAVjfkCwhYZHcQ?e=FHbReF) (Juego completo (solo ZM y MP, sin SP) con DLCs, solo en Español, y PlutoT6 ya incluido)
-    - Puedes agregar la carpeta **Soundtrack** si te interesa: [T6-Soundtrack.7z](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ETj3OOqzps9OgOAaOy-45g0BbhMI38YdE3Ndp0Ef3guaUQ?e=JORQrf)
-  - [Google Drive](https://drive.google.com/file/d/1hh8U6D682TnFbsBkFUjDSMODP96p4Ud1/view) (Juego completo (solo SP, sin ZM y MP), en Español, y Crack ya incluido)
-    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa). Puedes agregar la carpeta **redist** si te interesa (o si no vas a bajar el ZM / MP del enlace de arriba): [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view)
+  - ⚠️ **AVISO** - Los enlaces que tenga PlutoT6 ya incluido, pueden contener una versión vieja del mismo. Todos los archivos te servirán, pero quizás debas [actualizar manualmente el PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6).
+  - [Piry](https://piry.plutonium.pw/piry.exe) | Inglés - ZM + MP + DLC + PlutoT6
+    - Te recomiendo entrar al [Discord de Plutonium](../blob/master/README.md#enlaces-de-plutonium) y leer el canal **#readme** para tener más info.
+  - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) | Inglés - ZM + MP + DLC + PlutoT6
+  - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) | Inglés - ZM + MP + DLC + PlutoT6
+  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) | Multiidioma - SP + ZM + MP + DLC (Compatible al 100% solamente en Inglés y Ruso)
+  - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) | Español - ZM + MP + DLC + PlutoT6
+    - Puedes agregar la carpeta `Soundtrack` si te interesa: [T6-Soundtrack.7z](https://drive.google.com/file/d/1CqAhm7IkgNgTjvra94pZjdtboC_vOqq9/view)
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWquT7YRYgtHgp0I-7q0qAwByboMWZN7VAVjfkCwhYZHcQ?e=FHbReF) | Español - ZM + MP + DLC + PlutoT6
+    - Puedes agregar la carpeta `Soundtrack` si te interesa: [T6-Soundtrack.7z](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ETj3OOqzps9OgOAaOy-45g0BbhMI38YdE3Ndp0Ef3guaUQ?e=JORQrf)
+  - [Google Drive](https://drive.google.com/file/d/1hh8U6D682TnFbsBkFUjDSMODP96p4Ud1/view) | Español - SP + Crack
+    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa).
+    - Puedes agregar la carpeta `redist` si te interesa (o en caso de no descargar el ZM + MP de arriba): [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view)
   - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Edr_M47moZ5LgCmQ5WWWzM0BxwY_HDNjn5RDzSSM5U5GrA?e=E0cIso) (Juego completo (solo SP, sin ZM y MP), en Español, y Crack ya incluido)
-    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa). Puedes agregar la carpeta **redist** si te interesa (o si no vas a bajar el ZM / MP del enlace de arriba): [T6-Redist.7z](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdgLHCZGFddHh9ixRVhekJ4BoOLUyfNsja-9OfuqVf4Ilw?e=r86NKR)
+    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa).
+    - Puedes agregar la carpeta `redist` si te interesa (o en caso de no descargar el ZM + MP de arriba): [T6-Redist.7z](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdgLHCZGFddHh9ixRVhekJ4BoOLUyfNsja-9OfuqVf4Ilw?e=r86NKR)
 
 
 ## ¿Qué idiomas soporta PlutoT6?
@@ -35,7 +41,7 @@
 
 ## ¿Cómo puedo verificar mis archivos?
 - Para cualquier idioma, necesitas de Steam ([Verificar la integridad de los archivos del juego](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335) - [Borrar caché de descarga](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)).
-- Si tienes el juego en Inglés, puedes usar el [Verify Tool](https://awog.at/t/69).
+- Si tienes el juego en Inglés, puedes usar el [Piry](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) o [Verify Tool](https://awog.at/t/69).
 
 
 ## ¿Cómo puedo abrir la consola?
@@ -53,14 +59,14 @@
 - **Opción A**
   - Abre el juego y espera a que termine de cargar la XUI (el menú de PlutoT6, básicamente).
   - [Abre la consola](#c%C3%B3mo-puedo-abrir-la-consola).
-  - Escribe `name XXX` (por ejemplo: `name GitHub` y pulsa la tecla <kbd>Entrar</kbd>.
+  - Escribe `name XXX` (por ejemplo: `name GitHub`) y pulsa la tecla <kbd>Entrar</kbd>.
 - **Opción B**
   - Abre el juego y espera a que termine de cargar la XUI (el menú de PlutoT6, básicamente).
-  - Presiona <kbd>ALT</kbd> + <kbd>TAB</kbd> y selecciona la **Consola Externa**
-  - Escribe `name XXX` (por ejemplo: `name GitHub` y pulsa la tecla <kbd>Entrar</kbd>.
+  - Presiona <kbd>ALT</kbd> + <kbd>TAB</kbd> y selecciona la **Consola Externa**.
+  - Escribe `name XXX` (por ejemplo: `name GitHub`) y pulsa la tecla <kbd>Entrar</kbd>.
 - **Opción C**
-  - Asegurate de tener el juego cerrado.
-  - Ve a la carpeta **.\t6r\player** y abre el archivo **user.name** con algún programa como [Notepad++](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=25)
+  - Asegúrate de tener el juego cerrado.
+  - Ve a la carpeta `t6r\player` y abre el archivo `user.name` con algún programa como [Notepad++](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=25)
   - Modifica la primer (y única) línea con el nombre que quieres tener.
     - No agregues ninguna línea nueva!
   - Guarda el archivo.
@@ -77,9 +83,9 @@
 
 ## ¿Debo abrir los Puertos?
 - Si tienes problema para unirte a partidas (o que los demás se unan a la tuya):
-  - Abre el Puerto **4976** en **UDP**
-    - Puedes usar la consola externa y escribir **get net_port** para saber qué puerto se está usando realmente.
-  - Verifica que tu **t6rmp.exe** y **t6zm.exe** estén permitidos en el Firewall, y que no haya nada bloqueando el juego.
+  - Abre el Puerto **4976** en **UDP**.
+    - Puedes usar la consola externa y escribir `get net_port` para saber qué puerto se está usando realmente.
+  - Verifica que tu `t6rmp.exe` y `t6zm.exe` estén permitidos en el Firewall, y que no haya nada bloqueando el juego.
 
 
 # ¿Por qué no puedo ver mi propio servidor?
@@ -90,25 +96,24 @@
 
 
 ## ¿Cómo puedo crear una partida (LAN o Internet) sin un servidor dedicado?
-- El quien sea Host, debe iniciar el juego, darle a **CONTINUE TO MAIN MENU** y luego a **ONLINE**
-- Luego ir a **CUSTOM GAMES** y configurar todo como quiera; y darle a **START MATCH** cuando esté listo (si no sucede nada, [abre la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribe **xpartygo**)
-- Una vez que haya cargado el mapa, dile a tus amigos que abran el juego y desde la pantalla inicial (sin darle a continuar ni nada) [abran la consola](#c%C3%B3mo-puedo-abrir-la-consola) para escribir **connect IP:Puerto** (por ejemplo, connect 192.168.1.100:4976).
-  - Si no saben que puerto, el host debe usar la consola externa y escribir **get net_port** para saber qué puerto se está usando realmente.
+- El quien sea Host, debe iniciar el juego, darle a **CONTINUE TO MAIN MENU** y luego a **ONLINE**.
+- Luego ir a **CUSTOM GAMES** y configurar todo como quiera; y darle a **START MATCH** cuando esté listo (si no sucede nada, [abre la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribe `xpartygo`).
+- Una vez que haya cargado el mapa, dile a tus amigos que abran el juego y desde la pantalla inicial (sin darle a continuar ni nada) [abran la consola](#c%C3%B3mo-puedo-abrir-la-consola) para escribir `connect IP:Puerto` (por ejemplo, `connect 192.168.1.100:4976`).
+  - Si no saben que puerto, el host debe usar la consola externa y escribir `get net_port` para saber qué puerto se está usando realmente.
 - Listo, si todo va bien...podrán jugar. :P 
-- PD: Si pusieron un modo de juego que no admite BOTS (o se olvidaron de ponerlos) pueden usar el comando **spawnBot X** (donde X es un número del 1 al 18)
-  - En caso de que quieras hacer lo mismo, pero usando el [Servidor Dedicado](../wiki/Servidor), debes editar el **.bat** y reemplazar **localhost** con tu **IP** (por ejemplo, 192.168.1.100).
+  - Si pusieron un modo de juego que no admite BOTS (o se olvidaron de ponerlos) pueden usar el comando `spawnBot X` (donde X es un número del 1 al 18)
 
 
 ## ¿Cómo puedo jugar Sin Internet / Offline?
 - **Cliente**
-  - Crea un acceso directo del **t6rzm.exe** y **t6rmp.exe**
+  - Crea un acceso directo del `t6rzm.exe` y `t6rmp.exe`.
     - Editarás de la misma forma ambos archivos!
   - Dale click derecho al acceso directo creado, luego click en **Propiedades** y en la pestaña **Acceso directo** agrega esto al final de **Destino**: `-offline`
     - Por ejemplo: `"C:\Juegos\CoD BO II\t6rmp.exe" -offline`
   - Dale click en **Aplicar**, luego en **Aceptar** y listo.
     - Si PlutoT6 esta caido, o no puedes establecer conexión con Plutonium, se iniciará automáticamente en Modo Offline (sin necesidad de usar el parámetro `-offline`).
 - **Servidor**
-  - Ve a **.\t6r\data** y edita tu CFG (por ejemplo: **MP-Dedicated-Server.cfg**).
+  - Ve a `t6r\data` y edita tu CFG (por ejemplo: `MP-Dedicated-Server.cfg`).
   - Edita el valor del comando `sv_offline` para ponerlo en `"1"`:
 ```c
 // Offline Mode
@@ -133,9 +138,9 @@ sv_offline "1"
 
 
 ## ¿Cómo puedo desbloquear todo?
-- Una vez abierto el juego, dale click una sola vez a **UNLOCK A LOT BUT NOT EVERYTHING (YET)** y listo.
+- Una vez abierto el juego, dale click una sola vez a **UNLOCK A LOT BUT NOT EVERYTHING (YET)** y listo (no, no debes reiniciar el juego).
   - La otra es que abras la consola y escribas **unlockall**.
-    - Puede que debas jugar una partida completa (en un servidor dedicado) o en Public Match para que se guarde todo.
+    - Puede que debas jugar una partida completa (en un servidor dedicado o en Public Match) para que se guarde todo.
 
 
 ## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
@@ -145,10 +150,14 @@ sv_offline "1"
 - Para el resto, deberías de desbloquearlo jugando (o leyendo el enlace de arriba). :P 
 
 
-## ¿Cómo vuelvo a abrir el menú de PlutoT6?
-- Vuelve a la pantalla principal (si no lo estas), y pulsa **ESC**.
+## ¿Cómo puedo conservar / borrar mis estadísticas y demás datos de perfil?
+- Conserva / borra la carpeta `t6r\player`.
+  - Si solo te interesan las estadísticas, conserva / borra la carpeta `t6r\player\dw`.
 
+
+## ¿Cómo vuelvo a abrir el menú de PlutoT6?
+- Vuelve a la pantalla principal (si no lo estas), y pulsa <kbd>ESC</kbd>.
 
 ## ¿Cómo puedo unirme a un servidor protegido con contraseña?
-- Tienes que [abrir la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribir **password XXX** antes de conectarte al servidor.
-  - Por ejemplo: **password SRA** o **password "SJ SRA"**
+- Tienes que [abrir la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribir `password XXX` antes de conectarte al servidor.
+  - Por ejemplo: `password SRA` o `password "SJ SRA"`
