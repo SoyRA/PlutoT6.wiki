@@ -6,6 +6,8 @@
   - [Requisitos](../wiki/Cliente#requisitos)
     - [Aviso](../wiki/Cliente#aviso)
   - [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
+  - [Crear una partida](../wiki/Cliente#crear-una-partida)
+  - [Unirse a una partida](../wiki/Cliente#unirse-a-una-partida)
 - [Servidor](../wiki/Servidor)
   - [Requisitos](../wiki/Servidor#requisitos)
     - [Aviso](../wiki/Servidor#aviso)
