@@ -22,7 +22,7 @@
 ## Proceso de Instalación
 1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)**.
     - Quizás debas instalar manualmente el **[Visual C++ Redistributable 2010](https://www.microsoft.com/en-US/download/details.aspx?id=5555)** (`vcredist_x86.exe`) y **[DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109)** (`DXSETUP.exe`) desde la carpeta `Redist`.
-2. Descarga **[PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6)** y **[PlutoT6-Dedicated-Server-CFG.7z](https://github.com/SoyRA/PlutoT6/blob/master/PlutoT6-Dedicated-Server-CFG.7z)**, muévelos a la carpeta del juego base (`\steamapps\common\Call of Duty Black Ops II`).
+2. Descarga **[PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6)** y **[PlutoT6-DS-CFG.zip](https://github.com/SoyRA/PlutoT6/blob/master/PlutoT6/PlutoT6-DS-CFG.zip)**, muévelos a la carpeta del juego base (`\steamapps\common\Call of Duty Black Ops II`).
 3. Ponte a leer la parte de **[Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)**.
 4. Listo, ahora te toca iniciar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` tras haber configurado todo.
 
