@@ -31,7 +31,7 @@
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
 - Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent), [T6 DLC Store](http://t6dlc.rf.gd/) ó [Tienda T6 DLC](https://idtech3.tk/CoD/T6/)
-  - Salvo Steam, los otros son para el juego en Inglés.
+  - Steam lo decargará en el mismo idioma que tu juego, *AlterWarez* y *T6 DLC Store* son para Inglés y *Tienda T6 DLC* es para Español.
 
 
 ## ¿Puedo usar PlutoT6 en la misma carpeta que mi juego de Steam?
