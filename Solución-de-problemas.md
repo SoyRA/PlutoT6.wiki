@@ -112,6 +112,6 @@
 ## Mi juego funciona, pero no tiene sonido
 - Ve a **Opciones** -> **Ajustes** -> **Sonido** y verifica que **Dispositivo de sonido** esté usando el que corresponda.
   - Además de que tengas el **Volumen de efectos** y **Volumen general** al máximo (solo para probar). No olvides de darle a **Prueba del sistema** para saber si tienes sonido o no.
-- En caso de que lo anterior no funcione, cierra el juego y descarga el [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view) (a menos que tengas la carpeta **Redist** en tu juego), extraelo y ejecuta el `DXSETUP.exe` para instalar el **DirectX**.
-  - Si quieres, también puedes aprovechar y ejecutar el `vcredist_x86.exe` para instalar el **Visual C++ Redistributable 2012** (que es requerido por el juego).
-    - Una vez instalados ambos, ya debería de funcionar todo sin problemas (quizás debas volver a verificar los ajustes de sonido).
+- En caso de que lo anterior no funcione, cierra el juego y descarga el [T6-Redist.zip](https://drive.google.com/file/d/1rue2s0FW1uqhDG8Ibb4Dj3weeb-QKu7Q/view) (a menos que tengas la carpeta `Redist` donde tu juego), extraelo y ejecuta el `DXSETUP.exe` para instalar el [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109).
+  - Si quieres, también puedes aprovechar y ejecutar el `vcredist_x86.exe` para instalar el [Visual C++ Redistributable 2010](https://www.microsoft.com/en-US/download/details.aspx?id=5555).
+    - Una vez instalados ambos, ya debería de funcionar todo sin problemas (quizás debas volver a verificar los ajustes de sonido y/o reiniciar la PC).
