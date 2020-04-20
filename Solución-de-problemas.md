@@ -10,24 +10,24 @@
 - Tener una copia desactualizada de Windows es una mala idea, instala todas las actualizaciones vía Windows Update y listo.
 
 
-## La ejecución del código no puede continuar porque no se encontró binkw32.dll. Reinstalar el programa puede solucionar este problema.
-- Verifica tu juego en [Steam](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos), porque ese archivo es parte del juego.
+## La ejecución del código no puede continuar porque no se encontró binkw32.dll.
+- [Verifica tus archivos](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos), porque ese archivo es parte del juego.
   - O consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
 
 
-## La ejecución del código no puede continuar porque no se encontró D3DCompiler_47.dll. Reinstalar el programa puede solucionar este problema.
+## La ejecución del código no puede continuar porque no se encontró D3DCompiler_47.dll.
 - Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35).
   - Si el error persiste, y estas en Windows 7, descarga la [Actualización para Windows 7 (KB4019990)](https://www.catalog.update.microsoft.com/Search.aspx?q=KB4019990) correspondiente a tu arquitectura (x86 o x64).
 
 
-## La ejecución del código no puede continuar porque no se encontró XINPUT1_3.dll. Reinstalar el programa puede solucionar este problema.
+## La ejecución del código no puede continuar porque no se encontró XINPUT1_3.dll.
 - Descarga e instala [DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35).
 
 
-## La ejecución del código no puede continuar porque no se encontró t6r/t6r.dll. Reinstalar el programa puede solucionar este problema.
-- Debes permitir el archivo **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender).
-  - Busca en Google como hacerlo, dado que cada AV puede ser diferente. e,e
-- Verifica que tienes el archivo **t6r.dll** dentro de la carpeta **t6r**.
+## La ejecución del código no puede continuar porque no se encontró t6r/t6r.dll.
+- Debes permitir el archivo `t6r.dll` (o la carpeta del juego) en el Antivirus (como Windows Defender).
+  - Busca en Google como hacerlo, dado que cada AV puede ser diferente.
+- Verifica que tienes el archivo `t6r.dll` dentro de la carpeta `t6r`.
   - En caso de no tenerlo, vuelve a [descargar e instalar PlutoT6](../wiki/Cliente).
 
 
@@ -43,14 +43,14 @@
 
 ## Menú principal vació, sin texto o pantalla en gris.
 - Esto puede ocurrir porque la ruta del juego es muy larga (o contiene caracteres especiales).
-  - Te recomiendo mover tu juego a `C:\Juegos\CoD BO II`
+  - Te recomiendo mover tu juego a `C:\Juegos\CoD BO II`.
 
 
 ## Authentication error: Unknown error. / Game will run in offline mode.
 - **Opción A**
-  - Verifica que estás usando la última versión de Plutonium, ya sea visitando [Descargar e Instalar PlutoT6 en el Cliente](../wiki/Cliente) / [Descargar e Instalar PlutoT6 en el Servidor](../wiki/Servidor) como en el [Discord de Plutonium](../#enlaces-de-plutonium)
+  - Verifica que estás usando la [última versión](../wiki/Cliente) de Plutonium.
 - **Opción B**
-  - Plutonium se encuentra caído, visita su Discord para saber si va volver o que. :P 
+  - Plutonium se encuentra caído, visita su [Discord o Foro](../blob/master/README.md#enlaces-de-plutonium) para saber si va volver o que.
 - **Opción C**
   - Algo está bloqueando la conexión, verifique que el Firewall y el Antivirus no estén bloqueando el juego.
     - El problema puede pasar por el Router, tu ISP, etc. No hay mucho que pueda decirte, solo sabes que algo le impide a PlutoT6 acceder a Internet.
@@ -72,22 +72,29 @@
 
 
 ## UI ERROR 5XXXX (por ejemplo: 58339)
-- Tu perfil está corrupto, deberías [abrir la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribir **resetStats** o eliminar tu carpeta **\tr6\player**
+- Tu perfil está corrupto, deberías [abrir la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y escribir `resetStats` o eliminar tu carpeta `t6r\player`.
   - Se perderá todo tu progreso, y nunca desbloquees clases extras.
 
 
 ## Missing config file "default_mp.cfg" during initiliazation. May need to add to code_pre_gfx.
 - Tus archivos del juego están en mal estado.
-  - Verifica tu juego en [Steam](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos) o consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
+  - [Verifica tus archivos](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos) o consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
 
 
 ## EXE_CONFIGSTRINGMISMATCH
 - Te falta algún archivo DLC o tienes una copia pirata de mala calidad.
-  - Verifica tu juego en [Steam](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos) o consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
+  - [Verifica tus archivos](../wiki/Preguntas-Frecuentes#cómo-puedo-verificar-mis-archivos) o consigue una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) de calidad.
 
 
 ## Estoy cargando un mapa y me salen cuadrados rojos/verdes
 - Te falta dicho mapa, descargalo o entra a otro.
+
+
+## Siempre que hay un cambio de mapa, soy desconectado!
+- Suponiendo que tus archivos de juego y servidor están en buen estado:
+  - **[ZM]** No está del todo soportado que haya reinicio de mapas o cambio de mapa/modo.
+  - **[MP]** No estamos del todo seguros pero parece estar relacionado con que ciertos comandos no se ajustan a su valor predeterminado.
+    - El único comando conocido que causa esto (por ahora) es: `party_maxplayers`. Tambíen puede aplicar para **ZM**.
 
 
 ## Quiero conectar a un servidor y me aparece que fui desconectado! (Server Disconnected - Timed Out)
