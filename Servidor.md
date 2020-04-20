@@ -1,38 +1,58 @@
 ## Requisitos
-- Tener descargado e instalado programas como **[WinRAR](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=13&t=29)** y **[Notepad++](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=25)**
-- Tener habilitada la opción de **[Ver la Extensión de los Archivos](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=27)**
-- [Abrir los puertos](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
-- Permitir **t6rmp.exe** y **t6rzm.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
-- Permitir **t6r.dll** (o la carpeta del juego) en el Antivirus (como Windows Defender)
-- Leer todo para no cometer errores (preferiblemente, leer antes de hacer).
+- **Lee antes de hacer, así no cometerás errores.**
+- Conexión a Internet (no se requiere para una LAN física).
+- Una copia del **[Call of Duty: Black Ops II](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)**.
+  - Los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlcs) no son obligatorios, a menos que quieras jugar algo de un DLC.
+    - Puedes optar por el **[Dedicated Server Edition](../wiki/Servidor#optimizar-servidor)** que trae lo justo y necesario.
+- Permitir `t6rmp.exe` y `t6rzm.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
+- Permitir `t6r.dll` en el **Windows Defender** (y en cualquier otro Antivirus que tengas en uso).
+- Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25)
+  - Bastante útil para cuando debas editar los archivos archivos `.bat` y `.cfg` de más abajo.
+- Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=27).
+  - Bastante útil para que sepas cual es el archivo `.bat` y `.cfg`. :P 
+- [Abrir los puertos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
 
 ### Aviso
-- Deberás [abrir el puerto](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) (UDP) que uses con el comando **net_port**.
-- Puede que te interese leer [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor)
-- Si quieres cargar scripts CGS personalizados, puedes leer [Loading Custom GSC Scripts on Dedicated Servers](https://forum.awog.at/topic/96/loading-custom-gsc-scripts-on-dedicated-servers-for-plutonium-t6).
-- Si quieres una guía más completa / detallada, puedes leer [Dedicated Server Set-up Guide](https://forum.awog.at/topic/32/plutot6-server-set-up-guide).
-- No es recomendado que tengas Cliente y Servidor en la misma carpeta.
-- Puedes [crear una partida privada](../wiki/Preguntas-Frecuentes#cómo-puedo-crear-una-partida-lan-o-internet-sin-un-servidor-dedicado) en vez de hacer un servidor dedicado, en caso de querer jugar con tus amigos y eso.
+- PlutoT6 no edita tus archivos del juego, así que puedes [tener el juego de Steam y PlutoT6 en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-usar-plutot6-en-la-misma-carpeta-que-mi-juego-de-steam) y no preocuparte por algún tipo de ban.
+  - Aunque no es recomendado que tengas Cliente y Servidor en la misma carpeta.
+- Revisá **[qué puertos](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)** debes abrir.
+  - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a **4977**, por ejemplo) o tendrás un conflicto entre ambos.
+- También te puede interesar leer: [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor) - [Loading Custom GSC Scripts on Dedicated Servers](https://forum.awog.at/topic/96/loading-custom-gsc-scripts-on-dedicated-servers-for-plutonium-t6) - [Dedicated Server Set-up Guide](https://forum.awog.at/topic/32/plutot6-server-set-up-guide)
 
 ## Proceso de Instalación
-Suponiendo que ya tienes una copia del juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
+1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)**.
+    - Quizás debas instalar manualmente el **[Visual C++ Redistributable 2010](https://www.microsoft.com/en-US/download/details.aspx?id=5555)** (`vcredist_x86.exe`) y **[DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109)** (`DXSETUP.exe`) desde la carpeta `Redist`.
+2. Descarga **[PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6)** y **[PlutoT6-Dedicated-Server-CFG.7z](https://github.com/SoyRA/PlutoT6/blob/master/PlutoT6-Dedicated-Server-CFG.7z)**, muévelos a la carpeta del juego base (`\steamapps\common\Call of Duty Black Ops II`).
+3. Ponte a leer la parte de **[Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)**.
+4. Listo, ahora te toca iniciar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` tras haber configurado todo.
 
-1. Descargar el **[r372.zip](https://fastcache.plutonium.pw/r372.zip)** y luego el **[PlutoT6-Dedicated-Server-CFG.7z](https://github.com/SoyRA/PlutoT6/blob/master/PlutoT6-Dedicated-Server-CFG.7z)**
-2. Extraer su contenido en la carpeta donde tienes CoD: BO II instalado (por ejemplo: C:\Juegos\CoD BO II)
-3. Editar los archivos **.bat** y **.cfg** según tus necesidades.
-    - El **.bat** está en la carpeta principal, los **.cfg** a partir de **\t6r\data**
-      - Te aviso que esto no es como en otros CoD, así que lee bien mientras vas editando las cosas por favor.
-4. Ejecutar el archivo **.bat** para iniciar tu **Servidor Dedicado**.
+## Configuración del Servidor Dedicado
+- Editar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` a gusto.
+- Editar el `ZM-Dedicated-Server.cfg` o `MP-Dedicated-Server.cfg` que se encuentra en la carpeta `t6r\data` a gusto.
+  - Algunas opciones solo toman efecto si las pones en el modo de juego, lee lo que dice la CFG.
+- Puedes eliminar algunos archivos para ahorrar bastante espacio, y al mismo tiempo mejorar el servidor (dado que usará lo justo y necesario), lee la parte de [Optimizar Servidor](../wiki/Servidor#Optimizar-Servidor) para más información.
+  - Obviamente, no podrás jugar si eliminas todo eso...así que puedes crear una copia de tu juego para usarla como servidor.
 
-## Optimización: Archivos Necesarios
-- Puedes eliminar **TODOS LOS ARCHIVOS** excepto:
-  - Todo para ahorrar espacio, ~1.70 GB en total ocuparía si haces todo esto. Además de mejoras en los tiempos de carga, mayor estabilidad, etc.
+
+## Optimizar Servidor
+- Optimizar el servidor para un mejor rendimiento, desde una mayor estabilidad, menos tiempo de carga y consumo, hasta algunas (posibles) mejoras de conexión.
+- Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
+
+## Paso #01: Eliminar archivos innecesarios
+- Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recursos y mejorando los tiempos de carga...además tendrás un servidor con un peso de ~1.70 GB.
+- Deberás eliminar todos los archivos / carpetas, excepto:
+  - La otra opción es que descargues el **Dedicated Server Edition** que ya trae lo justo y necesario:
+    - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_dedicated_server_full.torrent) | Quizás incluye una versión vieja de PlutoT6, ten cuidado...
+    - [Google Drive](https://drive.google.com/file/d/1ljbIZaq0PsfRZTl0DUh1mMxlAinSyw-l/view) | Incluye los archivos de abajo, pero sin PlutoT6 y la CFG.
+      - [Mirror 1](https://drive.google.com/file/d/12HwTNeob-I3tliJIBtDl2wGwrP9eL24l/view) - [Mirror 2](https://drive.google.com/file/d/1OSFrsGo9RZFaZBDJgxxX_quit58fCGek/view) - [Mirror 3](https://drive.google.com/file/d/1lWyHgl0M-blPnqWonD07g_et1cAp_YqV/view)
+    - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ET5YtCTZezFDj1d5u7rl41ABsA4XPPTBt7DzODWX6gJqYA?e=EzeRyG) | Incluye los archivos de abajo, pero sin PlutoT6 y la CFG.
+      - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWPVA1Lc4YFChJ9ghKUtv70B0vhr9HukXcGncVChpQv9jg?e=LJ0jVe) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EXR0jy1djtdNrRhK97rMJAEBB7dBbar4T-_P7ut4SrTZvQ?e=MIp9Vr) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbaHZ7iCU-ZBgOkpG600F7sBgP84c037i_PS1FYHnAVS8Q?e=KBSAac)
 ```
 t6rmp.exe
 t6rzm.exe
 Start-Multiplayer-Dedicated-Server.bat
 Start-Zombies-Dedicated-Server.bat
-t6r --> Eliminar solamente "t6r\data\ui"
+t6r\data --> Eliminar todo en esta carpeta, excepto los .cfg, dw y gamesettings
 zone\all\code_post_gfx_mp.ff
 zone\all\code_post_gfx_zm.ff
 zone\all\code_pre_gfx_mp.ff
@@ -139,77 +159,14 @@ zone\all\zm_transit_gump_prealloc_3.ff
 zone\all\zm_transit_gump_town.ff
 zone\all\zm_transit_gump_tunnel.ff
 zone\all\zm_transit_patch.ff
-zone\english\en_code_post_gfx_mp.ff
-zone\english\en_code_post_gfx_zm.ff
-zone\english\en_common_mp.ff
-zone\english\en_common_zm.ff
-zone\english\en_dlc1_load_zm.ff
-zone\english\en_dlc2_load_zm.ff
-zone\english\en_dlc3_load_zm.ff
-zone\english\en_dlc4_load_zm.ff
-zone\english\en_faction_cd_mp.ff
-zone\english\en_faction_cd_sand_mp.ff
-zone\english\en_faction_fbi_mp.ff
-zone\english\en_faction_isa_mp.ff
-zone\english\en_faction_isa_sand_mp.ff
-zone\english\en_faction_multiteam_mp.ff
-zone\english\en_faction_multiteam_sand_mp.ff
-zone\english\en_faction_multiteam_snow_mp.ff
-zone\english\en_faction_multiteam_wet_mp.ff
-zone\english\en_faction_pla_mp.ff
-zone\english\en_faction_pla_wet_mp.ff
-zone\english\en_faction_pmc_mp.ff
-zone\english\en_faction_pmc_snow_mp.ff
-zone\english\en_faction_seals_mp.ff
-zone\english\en_faction_seals_snow_mp.ff
-zone\english\en_faction_seals_wet_mp.ff
-zone\english\en_mp_bridge.ff
-zone\english\en_mp_carrier.ff
-zone\english\en_mp_castaway.ff
-zone\english\en_mp_concert.ff
-zone\english\en_mp_dig.ff
-zone\english\en_mp_dockside.ff
-zone\english\en_mp_downhill.ff
-zone\english\en_mp_drone.ff
-zone\english\en_mp_express.ff
-zone\english\en_mp_frostbite.ff
-zone\english\en_mp_hijacked.ff
-zone\english\en_mp_hydro.ff
-zone\english\en_mp_la.ff
-zone\english\en_mp_magma.ff
-zone\english\en_mp_meltdown.ff
-zone\english\en_mp_mirage.ff
-zone\english\en_mp_nightclub.ff
-zone\english\en_mp_nuketown_2020.ff
-zone\english\en_mp_overflow.ff
-zone\english\en_mp_paintball.ff
-zone\english\en_mp_pod.ff
-zone\english\en_mp_raid.ff
-zone\english\en_mp_skate.ff
-zone\english\en_mp_slums.ff
-zone\english\en_mp_socotra.ff
-zone\english\en_mp_studio.ff
-zone\english\en_mp_takeoff.ff
-zone\english\en_mp_turbine.ff
-zone\english\en_mp_uplink.ff
-zone\english\en_mp_vertigo.ff
-zone\english\en_mp_village.ff
-zone\english\en_patch_mp.ff
-zone\english\en_patch_ui_mp.ff
-zone\english\en_patch_ui_zm.ff
-zone\english\en_patch_zm.ff
-zone\english\en_so_zclassic_zm_transit.ff
-zone\english\en_so_zencounter_zm_transit.ff
-zone\english\en_so_zsurvival_zm_transit.ff
-zone\english\en_ui_mp.ff
-zone\english\en_ui_zm.ff
-zone\english\en_zm_buried.ff
-zone\english\en_zm_highrise.ff
-zone\english\en_zm_nuked.ff
-zone\english\en_zm_prison.ff
-zone\english\en_zm_tomb.ff
-zone\english\en_zm_transit.ff
 localization_mp.txt
 localization_zm.txt
 binkw32.dll
 ```
+
+## Paso #02: Comprimir archivos
+- Bastante útil si vas a habilitar los **logs**, dado que pueden llegar a ocupar algunos GB.
+- Haz click derecho a la carpeta `t6r\data`, dale a **Propiedades**, selecciona la pestaña **General** y luego **Opciones avanzadas...**
+- Selecciona **Comprimir contenido para ahorrar espacio en disco**, haz click en **Aceptar** y nuevamente en **Aceptar**.
+- Elige **Aplicar cambios a esta carpeta y a todas las subcarpetas y archivos** y luego haz click en **Aceptar**.
+- Listo. :P 
