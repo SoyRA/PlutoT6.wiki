@@ -12,6 +12,7 @@
   - [Requisitos](../wiki/Servidor#requisitos)
     - [Aviso](../wiki/Servidor#aviso)
   - [Proceso de Instalación](../wiki/Servidor#proceso-de-instalación)
-  - [Optimización: Archivos Necesarios](../wiki/Servidor#optimización-archivos-necesarios)
+  - [Configuración del Servidor Dedicado](../wiki/Servidor#configuración-del-servidor-dedicado)
+  - [Optimizar Servidor](../wiki/Servidor#optimizar-servidor)
 - [Preguntas Frecuentes](../wiki/Preguntas-Frecuentes)
 - [Solución de problemas](../wiki/Solución-de-problemas)
