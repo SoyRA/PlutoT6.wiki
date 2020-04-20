@@ -30,6 +30,7 @@
 - Editar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` a gusto.
 - Editar el `ZM-Dedicated-Server.cfg` o `MP-Dedicated-Server.cfg` que se encuentra en la carpeta `t6r\data` a gusto.
   - Algunas opciones solo toman efecto si las pones en el modo de juego, lee lo que dice la CFG.
+  - Puedes encontrar más comandos en [Gmzorz](https://gmzorz.com/bo2dvars.html).
 - Puedes eliminar algunos archivos para ahorrar bastante espacio, y al mismo tiempo mejorar el servidor (dado que usará lo justo y necesario), lee la parte de [Optimizar Servidor](../wiki/Servidor#Optimizar-Servidor) para más información.
   - Obviamente, no podrás jugar si eliminas todo eso...así que puedes crear una copia de tu juego para usarla como servidor.
 
