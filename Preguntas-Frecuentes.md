@@ -5,22 +5,23 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/202970/).
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
-  - ⚠️ **AVISO** - Los enlaces que tenga PlutoT6 ya incluido, pueden contener una versión vieja del mismo. Todos los archivos te servirán, pero quizás debas [actualizar manualmente el PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6).
+  - ⚠️ **AVISO** - Los enlaces que tengan PlutoT6 ya incluido, pueden contener una versión vieja del mismo. Todos los archivos te servirán, pero quizás debas [actualizar manualmente el PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6).
   - [Piry](https://piry.plutonium.pw/piry.exe) | Inglés - ZM + MP + DLC + PlutoT6
-    - Te recomiendo entrar al [Discord de Plutonium](../blob/master/README.md#enlaces-de-plutonium) y leer el canal **#readme** para tener más info.
+    - Puedes obtener más información sobre Piry [aquí](https://forum.plutonium.pw/topic/965/bo2-readme).
   - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) | Inglés - ZM + MP + DLC + PlutoT6
   - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) | Inglés - ZM + MP + DLC + PlutoT6
-  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) | Multiidioma - SP + ZM + MP + DLC (Compatible al 100% solamente en Inglés y Ruso)
-  - [Google Drive](https://drive.google.com/file/d/104UUoWqw8tnXePxbOY4Rm93FPwnW3F6R/view) | Español - ZM + MP + DLC + PlutoT6
-    - Puedes agregar la carpeta `Soundtrack` si te interesa: [T6-Soundtrack.7z](https://drive.google.com/file/d/1CqAhm7IkgNgTjvra94pZjdtboC_vOqq9/view)
-  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWquT7YRYgtHgp0I-7q0qAwByboMWZN7VAVjfkCwhYZHcQ?e=FHbReF) | Español - ZM + MP + DLC + PlutoT6
-    - Puedes agregar la carpeta `Soundtrack` si te interesa: [T6-Soundtrack.7z](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ETj3OOqzps9OgOAaOy-45g0BbhMI38YdE3Ndp0Ef3guaUQ?e=JORQrf)
-  - [Google Drive](https://drive.google.com/file/d/1hh8U6D682TnFbsBkFUjDSMODP96p4Ud1/view) | Español - SP + Crack
-    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa).
-    - Puedes agregar la carpeta `redist` si te interesa (o en caso de no descargar el ZM + MP de arriba): [T6-Redist.7z](https://drive.google.com/file/d/1occ2uU_oQr4zcOpD4apVs0m7GVT7evC9/view)
-  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Edr_M47moZ5LgCmQ5WWWzM0BxwY_HDNjn5RDzSSM5U5GrA?e=E0cIso) (Juego completo (solo SP, sin ZM y MP), en Español, y Crack ya incluido)
-    - Compatible con el enlace de arriba, dado que los archivos a reemplazar son iguales (y viceversa).
-    - Puedes agregar la carpeta `redist` si te interesa (o en caso de no descargar el ZM + MP de arriba): [T6-Redist.7z](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdgLHCZGFddHh9ixRVhekJ4BoOLUyfNsja-9OfuqVf4Ilw?e=r86NKR)
+  - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) | Multiidioma - SP + ZM + MP + DLC
+    - Los DLC están completos solamente en Inglés y Ruso (o sea que si lo bajas en Español, los DLC no tendrán ciertos textos, audios, etc.).
+  - [Google Drive](https://drive.google.com/file/d/1285e701fTRqrTj8_thKkHcB4XLjZ5AKL/view) | Español - ZM + MP + DLC + PlutoT6
+    - [Mirror 1](https://drive.google.com/file/d/1SZ9m2z47lKSlYRUei2BmW5lFFc8O_uO_/view) - [Mirror 2](https://drive.google.com/file/d/1SwY0KwepRHx4ant-gWzkXnSeRsujzLpR/view) - [Mirror 3](https://drive.google.com/file/d/1xGQHjbSlHUUTN9HlJxcGOI3VRfM95qYw/view)
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EaL3LOtWqwlNsHR7gOGgrVYBxOMrCBLEUqkHAaFOfxS7mg?e=6FoWoE) | Español - ZM + MP + DLC + PlutoT6
+    - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbDTSmD4uyFDi9poZUTMKsAB46mw2pq4pxpTIZC3AsjMIA?e=yr19h2) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EeqtHXb-PcdGqI5HTyytQSgBzl-uK6LlJjFxXFrO2JXn6Q?e=2c1llP) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdoZbaIB-vBJq9G1eWwKk3UBKHDSpLUVMoCbtLa-aVnU4Q?e=hk34dI)
+  - [Google Drive](https://drive.google.com/file/d/1j5xS011wOEWkEAO4h6zNkNXxoyNo-dye/view) | Español - SP + Crack
+    - [Mirror 1](https://drive.google.com/file/d/1KeBFQw9a1nSdNn4mnXOZiFnc1zxPHJGT/view) - [Mirror 2](https://drive.google.com/file/d/12o9ggUAycSaW3Tr3NFnPGPcjNCF--2a5/view) - [Mirror 3](https://drive.google.com/file/d/1t4zdjDpH4mIP0qojYUko3PFw6Jt4suc2/view)
+      - Compatible con el enlace de arriba (Español - ZM + MP), dado que los archivos a reemplazar son iguales (y viceversa).
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbXsuEO5UJFPgrUJ7Lsnvr0BPB0L__vw1LwxuVDF3Klk4g?e=4iOHUG) | Español - SP + Crack
+    - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbAJb0f4pv5Pu7yhW4xzTxABtrEeYnK4HrAgZqSdrmUN0A?e=IVyl2O) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EcWvuBdQSTRBgvC7cv-ehioB98Jdh6z19m_Gj-fkrSOHbQ?e=fy0hks) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EeMfolLDpp5KkC6Fd2gazVAB4tKFhUrONT5ZTLuKH4onTA?e=69sQvb)
+      - Compatible con el enlace de arriba (Español - ZM + MP), dado que los archivos a reemplazar son iguales (y viceversa).
 
 
 ## ¿Qué idiomas soporta PlutoT6?
@@ -66,7 +67,7 @@
   - Escribe `name XXX` (por ejemplo: `name GitHub`) y pulsa la tecla <kbd>Entrar</kbd>.
 - **Opción C**
   - Asegúrate de tener el juego cerrado.
-  - Ve a la carpeta `t6r\player` y abre el archivo `user.name` con algún programa como [Notepad++](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=25)
+  - Ve a la carpeta `t6r\player` y abre el archivo `user.name` con algún programa como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25)
   - Modifica la primer (y única) línea con el nombre que quieres tener.
     - No agregues ninguna línea nueva!
   - Guarda el archivo.
@@ -90,18 +91,10 @@
 
 # ¿Por qué no puedo ver mi propio servidor?
 - Suponiendo que lo hiciste en tu propia casa, que en la consola del mismo te aparece `Sending heartbeat...` y ves tu servidor en [este enlace](https://kerberos.plutonium.pw/servers), es que tu Cable-Módem / Router no tiene soporte para **NAT Loopback**.
-  - El mundo podrá ver y conectar a tu servidor, pero tu (y cualquiera en tu red) no. En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](#cómo-puedo-abrir-la-consola) (oh sí, suponiendo que el puerto de tu servidor es 4976).
+  - El mundo podrá ver y conectar a tu servidor, pero tu (y cualquiera en tu red) no.
+  - En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](#cómo-puedo-abrir-la-consola) (suponiendo que el puerto de tu servidor es **4976**).
 - En caso contrario, donde ni tu ni nadie puede ver ni conectar al servidor, deberás de verificar la configuración del mismo, de los puertos que has abierto, etc.
-  No puedo explicarte todas las opciones posibles, quizás [esto](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) te ayude en algo.
-
-
-## ¿Cómo puedo crear una partida (LAN o Internet) sin un servidor dedicado?
-- El quien sea Host, debe iniciar el juego, darle a **CONTINUE TO MAIN MENU** y luego a **ONLINE**.
-- Luego ir a **CUSTOM GAMES** y configurar todo como quiera; y darle a **START MATCH** cuando esté listo (si no sucede nada, [abre la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribe `xpartygo`).
-- Una vez que haya cargado el mapa, dile a tus amigos que abran el juego y desde la pantalla inicial (sin darle a continuar ni nada) [abran la consola](#c%C3%B3mo-puedo-abrir-la-consola) para escribir `connect IP:Puerto` (por ejemplo, `connect 192.168.1.100:4976`).
-  - Si no saben que puerto, el host debe usar la consola externa y escribir `get net_port` para saber qué puerto se está usando realmente.
-- Listo, si todo va bien...podrán jugar. :P 
-  - Si pusieron un modo de juego que no admite BOTS (o se olvidaron de ponerlos) pueden usar el comando `spawnBot X` (donde X es un número del 1 al 18)
+  No puedo explicarte todas las opciones posibles, quizás [esto](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) te ayude en algo.
 
 
 ## ¿Cómo puedo jugar Sin Internet / Offline?
@@ -134,13 +127,13 @@ sv_offline "1"
 
 
 ## Quiero crear una clase ¿en donde la debo hacer?
-- Los **Servidores Dedicados** utilizan las clases que hayas creado en **PUBLIC MATCH**.
+- Los **Servidores Dedicados** utilizan las clases que hayas creado en **PARTIDA PÚBLICA**.
 
 
 ## ¿Cómo puedo desbloquear todo?
 - Una vez abierto el juego, dale click una sola vez a **UNLOCK A LOT BUT NOT EVERYTHING (YET)** y listo (no, no debes reiniciar el juego).
-  - La otra es que abras la consola y escribas **unlockall**.
-    - Puede que debas jugar una partida completa (en un servidor dedicado o en Public Match) para que se guarde todo.
+  - La otra es que abras la consola y escribas `unlockall`.
+    - Puede que debas jugar una partida completa (en un servidor dedicado o en PARTIDA PÚBLICA) para que se guarde todo.
 
 
 ## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
@@ -153,6 +146,7 @@ sv_offline "1"
 ## ¿Cómo puedo conservar / borrar mis estadísticas y demás datos de perfil?
 - Conserva / borra la carpeta `t6r\player`.
   - Si solo te interesan las estadísticas, conserva / borra la carpeta `t6r\player\dw`.
+    - Ten en cuenta que puedes pasar de tener `t6r\player\dw\124B9774` a `t6r\player\dw\013A8663` (o sea que tendrás que renombrar tu carpeta vieja a la nueva, o mover su contenido a la nueva).
 
 
 ## ¿Cómo vuelvo a abrir el menú de PlutoT6?
