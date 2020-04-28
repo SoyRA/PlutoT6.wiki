@@ -4,6 +4,15 @@
 - **[MP]** Faltan iconos de Rango en el Marcador.
 - **[MP]** Los Emblemas Personalizados no funcionan.
 - **[ZM]** El HUD no funciona en servidores con más de 4 jugadores.
+  - Los fallos de arriba son de la **R353**, ni idea si siguen sucediendo actualmente.
+
+***
+
+- **[ZM]** En TranZit y Buried, la partida se congela (a veces).
+- **[ZM]** Los Perma-Perks no se guardan (los desbloqueas pero luego de unos días desaparecen).
+- **[ZM]** No aparece la Lápida (Tombstone Soda).
+- **[ZM]** En TranZit, hay veces que los monos se bugean y no aparecen.
+  - Los fallos de arriba son de la **R372**, reportados por un usuario (Mr_PEPE).
 
 
 ## El punto de entrada del procedimiento AddDllDirectory no podía estar ubicado en la biblioteca de enlaces dinámicos KERNEL32.dll
