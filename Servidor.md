@@ -17,7 +17,7 @@
   - Aunque no es recomendado que tengas Cliente y Servidor en la misma carpeta.
 - Revisá **[qué puertos](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)** debes abrir.
   - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a **4977**, por ejemplo) o tendrás un conflicto entre ambos.
-- También te puede interesar leer: [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor) - [Loading Custom GSC Scripts on Dedicated Servers](https://forum.awog.at/topic/96/loading-custom-gsc-scripts-on-dedicated-servers-for-plutonium-t6) - [Dedicated Server Set-up Guide](https://forum.awog.at/topic/32/plutot6-server-set-up-guide)
+- También te puede interesar leer: [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor) - [Loading Custom GSC Scripts on Dedicated Servers](https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts) - [Dedicated Server Set-up Guide](https://forum.plutonium.pw/topic/13/plutot6-server-set-up-guide)
 
 ## Proceso de Instalación
 1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)**.
