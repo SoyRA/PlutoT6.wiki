@@ -7,6 +7,8 @@
 - Permitir `t6r.dll` en el **Windows Defender** (y en cualquier otro Antivirus que tengas en uso).
 
 ### Aviso
+- 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [PlutoT6 : Descarga e Instalación de Black Ops 2 - YouTube](https://www.youtube.com/watch?v=Tnqffd4zdvg)
+  - El vídeo se hace como si no tenés nada, donde te tocará descargar e instalar el juego base y se te enseñará a como instalar PlutoT6, jugar en Solo, Crear y Unirte a las Partidas, etc.
 - PlutoT6 no edita tus archivos del juego, así que puedes [tener el juego de Steam y PlutoT6 en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-usar-plutot6-en-la-misma-carpeta-que-mi-juego-de-steam) y no preocuparte por algún tipo de ban.
 
 ## Proceso de Instalación
