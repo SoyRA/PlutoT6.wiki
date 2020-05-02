@@ -162,6 +162,16 @@ sv_offline "1"
   - Inicia **PlutoT6** y verás que tienes los camuflajes que pusiste en **Redacted**.
     - Esto se basa en el tema [How to get DLC 2 Camo in PlutoT6](https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6).
 
+```
+     Redacted     -> PlutoT6
+59AE1FF3.Redacted -> mpClassSets
+6FB26EA8.Redacted -> mpstatsCompressed
+88B789C5.Redacted -> zmdatabk0000
+B4DAB91C.Redacted -> zmstatsCompressed
+D94AE16D.Redacted -> publicProfile
+FFFB90E1.Redacted -> mpdatabk0000
+```
+
 
 ## ¿Cómo puedo conservar / borrar mis estadísticas y demás datos de perfil?
 - Conserva / borra la carpeta `t6r\player`.
