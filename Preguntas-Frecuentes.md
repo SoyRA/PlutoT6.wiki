@@ -131,16 +131,36 @@ sv_offline "1"
 
 
 ## ¿Cómo puedo desbloquear todo?
-- Una vez abierto el juego, dale click una sola vez a **UNLOCK A LOT BUT NOT EVERYTHING (YET)** y listo (no, no debes reiniciar el juego).
-  - La otra es que abras la consola y escribas `unlockall`.
-    - Puede que debas jugar una partida completa (en un servidor dedicado o en PARTIDA PÚBLICA) para que se guarde todo.
+- **Opción A**
+  - Una vez abierto el juego, dale click una sola vez a **UNLOCK A LOT BUT NOT EVERYTHING (YET)**.
+  - No reinicies el juego ni nada! debes jugar un mapa al completo en **PARTIDA PÚBLICA** o en un **SERVIDOR DEDICADO**.
+    - O sea, una vez que terminó el mapa y cambió a otro, recién ahí podrías desconectarte, cerrar el juego, etc.
+  - Listo. :P 
+- **Opción B**
+  - Con el juego cerrado, descarga el **[mpstatsCompressed](https://1drv.ms/u/s!Am3nxN4tD1nimEsgG9cvqEZGrCjs?e=B1qBku)** y ponlo en `t6r\player\dw\########` reemplazando al que tenés.
+    - Cuidado, tus clases personalizadas serán eliminadas y te tocará volverlas a hacer.
+  - En la misma carpeta, elimina el `mpClassSets` y `mpdatabk0000`.
+  - Listo, ahora tendrás lo mismo que la **Opción A** sumado a que todas las armas tendrán todos los camuflajes desbloqueados (como el Oro y Diamante).
+    - Esto se basa en el tema [How to get Diamond Camo in PlutoT6](https://forum.plutonium.pw/topic/5/tutorial-how-to-get-diamond-camo-in-plutot6).
+    - Para el **Zombis** solo hay esto: [Shotgun Rank/Max Bank/All Perma-Perks](https://forum.plutonium.pw/topic/56/release-shotgun-rank-max-bank-all-perma-perks)
 
 
 ## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
-- Lamentablemente, los camuflajes del DLC 2 no están disponibles vía menú.
-  - Puedes usar [Redacted](https://redacted.se/) para ponerte los camuflajes del DLC 2 y luego pasarlos a PlutoT6 leyendo [How to get Diamond / DLC2 Camo in PlutoT6](https://forum.plutonium.pw/topic/5/tutorial-how-to-get-diamond-camo-in-plutot6).
-    - Anteriormente has leído sobre usar programas externos como _PlutoT6 Camo Changer by KRG_ pero te recomiendo no usarlo, dado que puede ser detectado como cheat y serás expulsado permanentemente de los servidores (debido a que editan la memoria como si fuera WH, Aimbot, etc.).
-- Para el resto, deberías de desbloquearlo jugando (o leyendo el enlace de arriba). :P 
+- **Aviso**
+  - Los camuflajes del **DLC2** / **DDC 2** no están disponibles [vía menú](https://i.imgur.com/5DjZEmE.png).
+  - No uses programas externos para editar PlutoT6, dado que correrás riesgo de ser expulsado permanentemente de todo PlutoT6.
+  - Este método puede que no sirva en el futuro, además que desconozco de qué tan estable sea.
+- **Opción A**
+  - Espera a que **PlutoT6** implemente dicha opción y listo. :P 
+- **Opción B**
+  - Puedes usar [Redacted](https://redacted.se/) para editar tus clases y luego moverlas a PlutoT6.
+  - En **PlutoT6** ve a `t6r\player\dw\########` y en **Redacted** ve a `Plugins\OpenNetStorage\Userfiles`.
+  - Copia tu `mpstatsCompressed` para pegarlo en `6FB26EA8.Redacted`.
+  - Inicia **Redacted**, pon **CONECTADO** -> **PARTIDA PÚBLICA** -> **CREAR UNA CLASE** y ponte a editar las clases para ponerle el camuflaje que vos quieras.
+    - Una vez finalizado todo, cierra el juego.
+  - Copia tu `6FB26EA8.Redacted` para pegarlo en `mpstatsCompressed`.
+  - Inicia **PlutoT6** y verás que tienes los camuflajes que pusiste en **Redacted**.
+    - Esto se basa en el tema [How to get DLC 2 Camo in PlutoT6](https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6).
 
 
 ## ¿Cómo puedo conservar / borrar mis estadísticas y demás datos de perfil?
