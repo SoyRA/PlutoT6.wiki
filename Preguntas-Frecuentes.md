@@ -154,6 +154,9 @@ sv_offline "1"
   - Espera a que **PlutoT6** implemente dicha opción y listo. :P 
 - **Opción B**
   - Puedes usar [Redacted](https://redacted.se/) para editar tus clases y luego moverlas a PlutoT6.
+    - 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [Steam + PlutoT6 + Redacted : Juega a Black Ops 2 usando una sola copia del juego! - YouTube](https://www.youtube.com/watch?v=y07YEvs9Mn0)
+    - Para los que tienen el juego base (y vienen de Steam), con la particularidad de que tendrás Steam, PlutoT6 y Redacted por separado.
+      - El vídeo perfecto para los que quieran probar varios proyectos sin crear distintas copias del juego base, especialmente porque Redacted modifica archivos del juego base y podría causarte problemas.
   - En **PlutoT6** ve a `t6r\player\dw\########` y en **Redacted** ve a `Plugins\OpenNetStorage\Userfiles`.
   - Copia tu `mpstatsCompressed` para pegarlo en `6FB26EA8.Redacted`.
   - Inicia **Redacted**, pon **CONECTADO** -> **PARTIDA PÚBLICA** -> **CREAR UNA CLASE** y ponte a editar las clases para ponerle el camuflaje que vos quieras.
