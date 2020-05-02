@@ -13,6 +13,8 @@
 - [Abrir los puertos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
 
 ### Aviso
+- 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [PlutoT6 : Crea un Servidor Dedicado en Black Ops 2 - YouTube](https://www.youtube.com/watch?v=_KTxqJ6jrKs)
+  - El vídeo explica como crear un Servidor Dedicado en el Modo Zombis y Multijugador.
 - PlutoT6 no edita tus archivos del juego, así que puedes [tener el juego de Steam y PlutoT6 en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-usar-plutot6-en-la-misma-carpeta-que-mi-juego-de-steam) y no preocuparte por algún tipo de ban.
   - Aunque no es recomendado que tengas Cliente y Servidor en la misma carpeta.
 - Revisá **[qué puertos](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)** debes abrir.
