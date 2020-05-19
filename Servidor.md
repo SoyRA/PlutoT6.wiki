@@ -50,6 +50,7 @@
       - [Mirror 1](https://drive.google.com/file/d/12HwTNeob-I3tliJIBtDl2wGwrP9eL24l/view) - [Mirror 2](https://drive.google.com/file/d/1OSFrsGo9RZFaZBDJgxxX_quit58fCGek/view) - [Mirror 3](https://drive.google.com/file/d/1lWyHgl0M-blPnqWonD07g_et1cAp_YqV/view)
     - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ET5YtCTZezFDj1d5u7rl41ABsA4XPPTBt7DzODWX6gJqYA?e=EzeRyG) | Incluye los archivos de abajo, pero sin PlutoT6 y la CFG.
       - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWPVA1Lc4YFChJ9ghKUtv70B0vhr9HukXcGncVChpQv9jg?e=LJ0jVe) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EXR0jy1djtdNrRhK97rMJAEBB7dBbar4T-_P7ut4SrTZvQ?e=MIp9Vr) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbaHZ7iCU-ZBgOkpG600F7sBgP84c037i_PS1FYHnAVS8Q?e=KBSAac)
+        - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/EiTx2LBRtEBMlXtXrJvTdRcBg2vlqBvBBq2BtgivJ4CM_g?e=78iPBB).
 ```
 t6rmp.exe
 t6rzm.exe
