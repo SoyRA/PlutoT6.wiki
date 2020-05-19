@@ -16,12 +16,14 @@
     - [Mirror 1](https://drive.google.com/file/d/1SZ9m2z47lKSlYRUei2BmW5lFFc8O_uO_/view) - [Mirror 2](https://drive.google.com/file/d/1SwY0KwepRHx4ant-gWzkXnSeRsujzLpR/view) - [Mirror 3](https://drive.google.com/file/d/1xGQHjbSlHUUTN9HlJxcGOI3VRfM95qYw/view)
   - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EaL3LOtWqwlNsHR7gOGgrVYBxOMrCBLEUqkHAaFOfxS7mg?e=6FoWoE) | Español - ZM + MP + DLC + PlutoT6
     - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbDTSmD4uyFDi9poZUTMKsAB46mw2pq4pxpTIZC3AsjMIA?e=yr19h2) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EeqtHXb-PcdGqI5HTyytQSgBzl-uK6LlJjFxXFrO2JXn6Q?e=2c1llP) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdoZbaIB-vBJq9G1eWwKk3UBKHDSpLUVMoCbtLa-aVnU4Q?e=hk34dI)
+      - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/El_pskbyRuVGlgFy3H1_w-EBrG6uI1GFjpNFmHJQEO9-cw?e=CGYFyg).
   - [Google Drive](https://drive.google.com/file/d/1j5xS011wOEWkEAO4h6zNkNXxoyNo-dye/view) | Español - SP + Crack
     - [Mirror 1](https://drive.google.com/file/d/1KeBFQw9a1nSdNn4mnXOZiFnc1zxPHJGT/view) - [Mirror 2](https://drive.google.com/file/d/12o9ggUAycSaW3Tr3NFnPGPcjNCF--2a5/view) - [Mirror 3](https://drive.google.com/file/d/1t4zdjDpH4mIP0qojYUko3PFw6Jt4suc2/view)
       - Compatible con el enlace de arriba (Español - ZM + MP), dado que los archivos a reemplazar son iguales (y viceversa).
   - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbXsuEO5UJFPgrUJ7Lsnvr0BPB0L__vw1LwxuVDF3Klk4g?e=4iOHUG) | Español - SP + Crack
     - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbAJb0f4pv5Pu7yhW4xzTxABtrEeYnK4HrAgZqSdrmUN0A?e=IVyl2O) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EcWvuBdQSTRBgvC7cv-ehioB98Jdh6z19m_Gj-fkrSOHbQ?e=fy0hks) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EeMfolLDpp5KkC6Fd2gazVAB4tKFhUrONT5ZTLuKH4onTA?e=69sQvb)
       - Compatible con el enlace de arriba (Español - ZM + MP), dado que los archivos a reemplazar son iguales (y viceversa).
+        - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/Es6l0ccgXghCta5JjC_EWiIBWASfwWq8NjqwDZx5tyTKBQ?e=jer2Iw).
 
 
 ## ¿Qué idiomas soporta PlutoT6?
