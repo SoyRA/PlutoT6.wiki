@@ -10,7 +10,7 @@ PlutoT6 introduce un montón de características a los usuarios y permite una al
 - [X] Soporte para LAN (no requiere conexión a Internet)
 - [ ] ~~Sistema de Amigos~~
 - [X] Consola Interna y Externa
-- [X] Anti-Cheat
+- [ ] ~~Anti-Cheat~~
 - [X] Fácil de instalar
 
 ## Guía de instalación de PlutoT6

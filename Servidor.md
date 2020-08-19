@@ -6,11 +6,11 @@
     - Puedes optar por el **[Dedicated Server Edition](../wiki/Servidor#optimizar-servidor)** que trae lo justo y necesario.
 - Permitir `t6rmp.exe` y `t6rzm.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
 - Permitir `t6r.dll` en el **Windows Defender** (y en cualquier otro Antivirus que tengas en uso).
-- Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25)
+- Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=25)
   - Bastante útil para cuando debas editar los archivos archivos `.bat` y `.cfg` de más abajo.
-- Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=27).
+- Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=27).
   - Bastante útil para que sepas cual es el archivo `.bat` y `.cfg`. :P 
-- [Abrir los puertos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
+- [Abrir los puertos](https://sjsolojuegos.cf/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
 
 ### Aviso
 - 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [PlutoT6 : Crea un Servidor Dedicado en Black Ops 2 - YouTube](https://www.youtube.com/watch?v=_KTxqJ6jrKs)
@@ -19,12 +19,12 @@
   - Aunque no es recomendado que tengas Cliente y Servidor en la misma carpeta.
 - Revisá **[qué puertos](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)** debes abrir.
   - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a **4977**, por ejemplo) o tendrás un conflicto entre ambos.
-- También te puede interesar leer: [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor) - [Loading Custom GSC Scripts on Dedicated Servers](https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts) - [Dedicated Server Set-up Guide](https://forum.plutonium.pw/topic/13/plutot6-server-set-up-guide)
+- También te puede interesar leer: [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor) - [Loading Custom GSC Scripts on Dedicated Servers](https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts) ([Wayback Machine](https://web.archive.org/web/20200819143139if_/https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts) - [Archive](https://archive.is/U1HMk))
 
 ## Proceso de Instalación
 1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)**.
     - Quizás debas instalar manualmente el **[Visual C++ Redistributable 2010](https://www.microsoft.com/en-US/download/details.aspx?id=5555)** (`vcredist_x86.exe`) y **[DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109)** (`DXSETUP.exe`) desde la carpeta `Redist`.
-2. Descarga **[PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6)** y **[PlutoT6-DS-CFG.zip](https://github.com/SoyRA/PlutoT6/blob/master/PlutoT6/PlutoT6-DS-CFG.zip)**, muévelos a la carpeta del juego base (`\steamapps\common\Call of Duty Black Ops II`).
+2. Descarga **[PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6)** y **[PlutoT6-R372-DS-CFG.7z](https://github.com/SoyRA/PlutoT6/raw/master/Archivado/R372/PlutoT6-R372-DS-CFG.7z)**, muévelos a la carpeta del juego base (`\steamapps\common\Call of Duty Black Ops II`).
 3. Ponte a leer la parte de **[Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)**.
 4. Listo, ahora te toca iniciar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` tras haber configurado todo.
 

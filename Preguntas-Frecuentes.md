@@ -1,13 +1,12 @@
 ## ¿Donde puedo descargar la última versión de PlutoT6?
-- Descarga el **[Piry](https://piry.plutonium.pw/piry.exe)** para obtener siempre la última versión, solo si tienes el juego en Inglés.
-  - Para el resto de idiomas, aquí la última versión: **[r372.zip](https://fastcache.plutonium.pw/r372.zip)**.
+- La puedes descargar desde aquí: **[PlutoT6-R372.7z](https://github.com/SoyRA/PlutoT6/raw/master/Archivado/R372/PlutoT6-R372.7z)**
+  - Ojo, esta versión es la última antes de que ahora usen el Plutonium Launcher (R791 y superior). Si quieres la autentica última versión, deberás leer la versión actualizada de mi Repositorio / Wiki o leer la guía oficial en Inglés: [How to install/update Plutonium T6](https://forum.plutonium.pw/topic/2819/how-to-install-update-plutonium-t6)
 
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/202970/).
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
   - ⚠️ **AVISO** - Los enlaces que tengan PlutoT6 ya incluido, pueden contener una versión vieja del mismo. Todos los archivos te servirán, pero quizás debas [actualizar manualmente el PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6).
-  - [Piry](https://piry.plutonium.pw/piry.exe) | Inglés - ZM + MP + DLC + PlutoT6
-    - Puedes obtener más información sobre Piry [aquí](https://forum.plutonium.pw/topic/965/bo2-readme).
+  - [Piry](https://piry.plutonium.pw/piry.exe) | Inglés - ZM + MP + DLC
   - [AlterWarez](https://dss0.cc/alterwarez/download/pluto_t6_full_game.torrent) | Inglés - ZM + MP + DLC + PlutoT6
   - [Google Drive](https://drive.google.com/file/d/1jUM6EzrC-O4FWLzcV41z8pk_utoh3KcP/view) | Inglés - ZM + MP + DLC + PlutoT6
   - [FitGirl Repacks](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=11&t=6) | Multiidioma - SP + ZM + MP + DLC
@@ -69,7 +68,7 @@
   - Escribe `name XXX` (por ejemplo: `name GitHub`) y pulsa la tecla <kbd>Entrar</kbd>.
 - **Opción C**
   - Asegúrate de tener el juego cerrado.
-  - Ve a la carpeta `t6r\player` y abre el archivo `user.name` con algún programa como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25)
+  - Ve a la carpeta `t6r\player` y abre el archivo `user.name` con algún programa como [Notepad++](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=25)
   - Modifica la primer (y única) línea con el nombre que quieres tener.
     - No agregues ninguna línea nueva!
   - Guarda el archivo.
@@ -96,7 +95,7 @@
   - El mundo podrá ver y conectar a tu servidor, pero tu (y cualquiera en tu red) no.
   - En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](#cómo-puedo-abrir-la-consola) (suponiendo que el puerto de tu servidor es **4976**).
 - En caso contrario, donde ni tu ni nadie puede ver ni conectar al servidor, deberás de verificar la configuración del mismo, de los puertos que has abierto, etc.
-  No puedo explicarte todas las opciones posibles, quizás [esto](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) te ayude en algo.
+  No puedo explicarte todas las opciones posibles, quizás [esto](https://sjsolojuegos.cf/Forum/viewtopic.php?f=17&t=38) te ayude en algo.
 
 
 ## ¿Cómo puedo jugar Sin Internet / Offline?
@@ -143,8 +142,8 @@ sv_offline "1"
     - Cuidado, tus clases personalizadas serán eliminadas y te tocará volverlas a hacer.
   - En la misma carpeta, elimina el `mpClassSets` y `mpdatabk0000`.
   - Listo, ahora tendrás lo mismo que la **Opción A** sumado a que todas las armas tendrán todos los camuflajes desbloqueados (como el Oro y Diamante).
-    - Esto se basa en el tema [How to get Diamond Camo in PlutoT6](https://forum.plutonium.pw/topic/5/tutorial-how-to-get-diamond-camo-in-plutot6).
-    - Para el **Zombis** solo hay esto: [Shotgun Rank/Max Bank/All Perma-Perks](https://forum.plutonium.pw/topic/56/release-shotgun-rank-max-bank-all-perma-perks)
+    - Esto se basa en el tema [How to get Diamond Camo in PlutoT6](https://forum.plutonium.pw/topic/5/tutorial-how-to-get-diamond-camo-in-plutot6) ([Wayback Machine](https://web.archive.org/web/20200819144659if_/https://forum.plutonium.pw/topic/5/obsolete-how-to-get-diamond-camo-in-plutot6) - [Archive](https://archive.is/vDzu8))
+    - Para el **Zombis** solo hay esto: [Shotgun Rank/Max Bank/All Perma-Perks](https://forum.plutonium.pw/topic/56/release-shotgun-rank-max-bank-all-perma-perks) ([Wayback Machine](https://web.archive.org/web/20200819145021if_/https://forum.plutonium.pw/topic/56/release-shotgun-rank-max-bank-all-perma-perks) - [Archive](https://archive.is/KF2wP))
 
 
 ## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
@@ -165,7 +164,7 @@ sv_offline "1"
     - Una vez finalizado todo, cierra el juego.
   - Copia tu `6FB26EA8.Redacted` para pegarlo en `mpstatsCompressed`.
   - Inicia **PlutoT6** y verás que tienes los camuflajes que pusiste en **Redacted**.
-    - Esto se basa en el tema [How to get DLC 2 Camo in PlutoT6](https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6).
+    - Esto se basa en el tema [How to get DLC 2 Camo in PlutoT6](https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6)  ([Wayback Machine](https://web.archive.org/web/20200819145346if_/https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6) - [Archive](https://archive.is/vaA93)).
 
 ```
      Redacted     -> PlutoT6
