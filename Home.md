@@ -10,7 +10,7 @@ PlutoT6 introduce un montón de características a los usuarios y permite una al
 - [X] Soporte para LAN (no requiere conexión a Internet)
 - [ ] ~~Sistema de Amigos~~
 - [X] Consola Interna y Externa
-- [ ] ~~Anti-Cheat~~
+- [X] Anti-Cheat
 - [X] Fácil de instalar
 
 ## Guía de instalación de PlutoT6
@@ -18,7 +18,7 @@ PlutoT6 introduce un montón de características a los usuarios y permite una al
 - [Como instalar PlutoT6 en el Servidor (Windows)](../wiki/Servidor)
 
 ## Pedir ayuda
-- Puedes pedir ayuda en el [Discord o Foro](../blob/master/README.md#enlaces-de-plutonium) de Plutonium.
+- Puedes pedir ayuda en el [Discord o Foro](../#enlaces-de-plutonium) de Plutonium.
   - Problema que estás teniendo.
     - Hazlo lo más descriptivo posible, decir "el menú principal no carga" es mejor que decir "no carga".
   - ¿Qué has intentado hacer ya?

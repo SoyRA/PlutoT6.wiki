@@ -1,6 +1,7 @@
 ## ¿Donde puedo descargar la última versión de PlutoT6?
-- La puedes descargar desde aquí: **[PlutoT6-R372.7z](https://github.com/SoyRA/PlutoT6/raw/master/Archivado/R372/PlutoT6-R372.7z)**
-  - Ojo, esta versión es la última antes de que ahora usen el Plutonium Launcher (R791 y superior). Si quieres la autentica última versión, deberás leer la versión actualizada de mi Repositorio / Wiki o leer la guía oficial en Inglés: [How to install/update Plutonium T6](https://forum.plutonium.pw/topic/2819/how-to-install-update-plutonium-t6)
+- Debes descargar el **[Plutonium Updater](http://cdn.plutonium.pw/updater/plutonium.exe)** y luego iniciarlo, así se descargará el **Plutonium Launcher** y **PlutoT6**.
+  - Recuerda que debes crearte una cuenta en el **[Foro de Plutonium](../../PlutoT6#enlaces-de-plutonium)** y verificarla con el correo que te llegará (revisa Spam y otras carpetas, aunque puede que no llegue al instante) si es que quieres jugar **En Línea** / **Online**.
+    - Quizás te guste leer [¿Donde se instala todo? ¿Donde puedo encontrar el plutonium.exe y otros archivos?](../wiki/Preguntas-Frecuentes#donde-se-instala-todo-donde-puedo-encontrar-el-plutoniumexe-y-otros-archivos)
 
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/202970/).
@@ -24,10 +25,8 @@
       - Compatible con el enlace de arriba (Español - ZM + MP), dado que los archivos a reemplazar son iguales (y viceversa).
         - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/Es6l0ccgXghCta5JjC_EWiIBWASfwWq8NjqwDZx5tyTKBQ?e=jer2Iw).
 
-
 ## ¿Qué idiomas soporta PlutoT6?
 - Todos los idiomas son soportados mientras sean de la última versión de Steam.
-
 
 ## ¿Necesito los DLCs?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
@@ -35,157 +34,128 @@
 - Puedes descargarlos desde [Steam](https://store.steampowered.com/app/202970/), [AlterWarez](https://dss0.cc/alterwarez/download/t6_dlcs.torrent), [T6 DLC Store](http://t6dlc.rf.gd/) ó [Tienda T6 DLC](https://idtech3.tk/CoD/T6/)
   - Steam lo decargará en el mismo idioma que tu juego, *AlterWarez* y *T6 DLC Store* son para Inglés y *Tienda T6 DLC* es para Español.
 
-
 ## ¿Puedo usar PlutoT6 en la misma carpeta que mi juego de Steam?
 - Si, PlutoT6 no modifica ningún archivo del juego base.
   - No, no hay riesgo de VAC, TAC ni nada. Salvo que pongas los DLC (sin haberlos comprado), en tal caso deberás crear una copia de tu juego dedicada a los DLC y PlutoT6.
 
+## ¿Donde se instala todo? ¿Donde puedo encontrar el plutonium.exe y otros archivos?
+- El `plutonium.exe` es el **Plutonium Updater**, que lo descargas desde [aquí](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6).
+  - Puedes dejarlo prácticamente donde quieras, pero quizás te guste moverlo a `%LOCALAPPDATA%\Plutonium` y luego crear un acceso directo (porque en esa carpeta es donde se instala todo lo de Plutonium).
+- El `plutonium-launcher-win32.exe` es el **Plutonium Launcher** y se encuentra en `%LOCALAPPDATA%\Plutonium\bin`.
+  - En la misma carpeta encuentras el `plutonium-bootstrapper-win32.exe`.
+- El `config.json` es el archivo que guarda tu Usuario/Contraseña, además de la ruta que dijiste donde tienes el juego base, y se encuentra en `%LOCALAPPDATA%\Plutonium`.
+  - Si lo eliminas, te pedirá poner de nuevo tu usuario, contraseña y la carpeta donde tengas el juego.
+- La carpeta `%LOCALAPPDATA%\Plutonium\storage\demonware\18397` y `%LOCALAPPDATA%\Plutonium\storage\t6` son de PlutoT6.
+  - La primera tiene tus estadísticas, clases personalizadas, etc. en la carpeta `user`.
+- La carpeta `players` y `t6r` están en la carpeta del juego, si un día lo cambian para que la misma quede 100% "separada" de PlutoT6, es posible que las muevan a `%LOCALAPPDATA%\Plutonium\storage\t6`.
+  - Pero bueno, solo es una posibilidad...siempre revisa la lista de cambios y listo. :P 
 
 ## ¿Cómo puedo verificar mis archivos?
 - Para cualquier idioma, necesitas de Steam ([Verificar la integridad de los archivos del juego](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335) - [Borrar caché de descarga](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638)).
 - Si tienes el juego en Inglés, puedes usar el [Piry](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6) o [Verify Tool](https://awog.at/t/69).
 
-
 ## ¿Cómo puedo abrir la consola?
-- Una vez que hayas abierto el juego y haya terminado de cargar la XUI (el menú de PlutoT6, básicamente):
+- Una vez que hayas abierto el juego y haya terminado de cargar el menú de PlutoT6, cierra este último y luego:
   - Pulsa la tecla <kbd>^</kbd> si tu teclado es QWERTZ.
   - Pulsa la tecla <kbd>~</kbd> si tu teclado es QWERTY (US).
   - Pulsa la tecla <kbd>'</kbd> si tu teclado es QWERTY (UK).
     - En la mayoría de teclados, es [la tecla arriba del TAB / debajo del ESC](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg). :P 
 
-
 ## ¿Cómo puedo cambiar mi nombre?
 - **Aviso**
   - Es recomendable que pongas un nombre de 4 o más caracteres de largo para evitar problemas.
   - No uses caracteres especiales, tu nombre puede ser alfanumérico, con espacios, con color y con caracteres ASCII.
-- **Opción A**
-  - Abre el juego y espera a que termine de cargar la XUI (el menú de PlutoT6, básicamente).
-  - [Abre la consola](#c%C3%B3mo-puedo-abrir-la-consola).
-  - Escribe `name XXX` (por ejemplo: `name GitHub`) y pulsa la tecla <kbd>Entrar</kbd>.
-- **Opción B**
-  - Abre el juego y espera a que termine de cargar la XUI (el menú de PlutoT6, básicamente).
-  - Presiona <kbd>ALT</kbd> + <kbd>TAB</kbd> y selecciona la **Consola Externa**.
-  - Escribe `name XXX` (por ejemplo: `name GitHub`) y pulsa la tecla <kbd>Entrar</kbd>.
-- **Opción C**
-  - Asegúrate de tener el juego cerrado.
-  - Ve a la carpeta `t6r\player` y abre el archivo `user.name` con algún programa como [Notepad++](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=25)
-  - Modifica la primer (y única) línea con el nombre que quieres tener.
-    - No agregues ninguna línea nueva!
-  - Guarda el archivo.
-  - Inicia el juego.
-
+- **Cambiar nombre**
+  - Asegúrate de tener el Juego y Plutonium Launcher cerrados.
+  - Ve al [Foro de Plutonium](../../PlutoT6#enlaces-de-plutonium), inicia sesión, haz click en tu Perfil (tu imagen de usuario) y luego en **Editar Perfil**.
+  - Haz click en **Cambiar nombre de usuario**, escribe el **Nombre de usuario** que quieras tener y pon tu **Contraseña actual**, luego dale click a **Cambiar nombre de usuario**.
+  - Listo, ahora cuando abras Plutonium te pedirá que vuelvas a poner tu usuario y contraseña (debido a que cambiaste tu nombre).
 
 ## ¿Hay Matchmaking, servidores dedicados o algo?
 - No hay Matchmaking, solamente Servidores Dedicados.
 
-
 ## ¿Puedo usar el Modo Cine?
 - Lamentablemente, no es soportado en PlutoT6, así que no.
-
 
 ## ¿Debo abrir los Puertos?
 - Si tienes problema para unirte a partidas (o que los demás se unan a la tuya):
   - Abre el Puerto **4976** en **UDP**.
     - Puedes usar la consola externa y escribir `get net_port` para saber qué puerto se está usando realmente.
-  - Verifica que tu `t6rmp.exe` y `t6zm.exe` estén permitidos en el Firewall, y que no haya nada bloqueando el juego.
+  - Verifica que tu `plutonium.exe`, `plutonium-bootstrapper-win32.exe` y `plutonium-launcher-win32.exe` estén permitidos en el Firewall, y que no haya nada bloqueando el juego.
 
-
-# ¿Por qué no puedo ver mi propio servidor?
-- Suponiendo que lo hiciste en tu propia casa, que en la consola del mismo te aparece `Sending heartbeat...` y ves tu servidor en [este enlace](https://kerberos.plutonium.pw/servers), es que tu Cable-Módem / Router no tiene soporte para **NAT Loopback**.
+## ¿Por qué no puedo ver mi propio servidor?
+- Asumiendo que seguiste [esta guía](../wiki/Servidor) y usaste esos archivos:
+  - Verifica que el `Start-Multiplayer-Dedicated-Server.bat` / `Start-Zombies-Dedicated-Server.bat` tengan:
+    - Server Key : Verifica que hayas puesto bien dicha clave, recuerda que sólo puedes usar una clave por servidor (no podes usar la misma clave para 2 o más) y que debes elegir bien el Juego (no hagas una clave para MP si vas a iniciar un servidor ZM).
+    - Server Visibility : Debe estar puesto en Internet.
+- También verifica que tu servidor muestre mensajes como `Sending heartbeat...` / `Heartbeat successful.` / `Received SV OOB "pingreq" from IP:Port` (especialmente lo de heartbeat).
+- Si todo lo anterior está bien, y asumiendo que lo hiciste en tu propia casa, es posible que tu Cable-Módem / Router no tiene soporte para **NAT Loopback**:
   - El mundo podrá ver y conectar a tu servidor, pero tu (y cualquiera en tu red) no.
-  - En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](#cómo-puedo-abrir-la-consola) (suponiendo que el puerto de tu servidor es **4976**).
+  - En dicho caso, deberás de conectar escribiendo `connect localhost:4976` [en la consola](../wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-abrir-la-consola) (suponiendo que el puerto de tu servidor es **4976**).
 - En caso contrario, donde ni tu ni nadie puede ver ni conectar al servidor, deberás de verificar la configuración del mismo, de los puertos que has abierto, etc.
   No puedo explicarte todas las opciones posibles, quizás [esto](https://sjsolojuegos.cf/Forum/viewtopic.php?f=17&t=38) te ayude en algo.
 
-
 ## ¿Cómo puedo jugar Sin Internet / Offline?
+- **Aviso**
+  - Al usar el Modo LAN (`-lan`), no hay autentificación con los servidores, se desactiva el Anti-Cheat, etc.
+  - Es posible jugar con Internet, abriendo puertos, etc.
+    - No estás forzado a jugar en una LAN real al usar este modo.
 - **Cliente**
-  - Crea un acceso directo del `t6rzm.exe` y `t6rmp.exe`.
-    - Editarás de la misma forma ambos archivos!
-  - Dale click derecho al acceso directo creado, luego click en **Propiedades** y en la pestaña **Acceso directo** agrega esto al final de **Destino**: `-offline`
-    - Por ejemplo: `"C:\Juegos\CoD BO II\t6rmp.exe" -offline`
-  - Dale click en **Aplicar**, luego en **Aceptar** y listo.
-    - Si PlutoT6 esta caido, o no puedes establecer conexión con Plutonium, se iniciará automáticamente en Modo Offline (sin necesidad de usar el parámetro `-offline`).
+  - Asumiendo que el `plutonium.exe` o `plutonium-launcher-win32.exe` no funcionan cuando no hay conexión, deberás descargar mi [PU.bat](XXX) y moverlo a `%LOCALAPPDATA%\Plutonium`.
+  - Edita el `PU.bat` para poner la carpeta donde tengas el juego base y el nombre que quieras tener.
+  - Inicia el `PU.bat`, escribe el número de lo que quieras iniciar y luego pulsa <kbd>Entrar</kbd>.
 - **Servidor**
-  - Ve a `t6r\data` y edita tu CFG (por ejemplo: `MP-Dedicated-Server.cfg`).
-  - Edita el valor del comando `sv_offline` para ponerlo en `"1"`:
-```c
-// Offline Mode
-// "0" - Online Mode
-// "1" - Offline Mode (useful for LANs or in the case we get shut down)
-sv_offline "1"
-```
+  - Asumiendo que seguiste [esta guía](../wiki/Servidor) y usaste esos archivos, edita el `Start-Multiplayer-Dedicated-Server.bat` / `Start-Zombies-Dedicated-Server.bat` y pon el **Server Visibility** (`GameDSM`) en `1`.
   - Guarda el archivo y luego inicia tu Servidor Dedicado.
-
 
 ## ¿Cuántos jugadores puedo tener en Zombis?
 - Se pueden hasta 8 máximo, pero cuando se llegan a 5 o más se congelarán los puntos en el HUD (no en el marcador pulsando TAB) y pueden haber otros fallos.
   - Jugando con 4 o menos, no pasará nada.
 
-
 ## ¿Puedo usar BOTS en servidores dedicados?
 - No, dado que crashean el servidor.
-
 
 ## Quiero crear una clase ¿en donde la debo hacer?
 - Los **Servidores Dedicados** utilizan las clases que hayas creado en **PARTIDA PÚBLICA**.
 
-
 ## ¿Cómo puedo desbloquear todo?
 - **Opción A**
-  - Una vez abierto el juego, dale click una sola vez a **UNLOCK A LOT BUT NOT EVERYTHING (YET)**.
+  - Una vez abierto el juego, y que haya terminado de cargar el menú de PlutoT6, cierra dicho menú.
+  - Ahora [abre la consola](../wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-abrir-la-consola) y escribe `unlockall`.
   - No reinicies el juego ni nada! debes jugar un mapa al completo en **PARTIDA PÚBLICA** o en un **SERVIDOR DEDICADO**.
     - O sea, una vez que terminó el mapa y cambió a otro, recién ahí podrías desconectarte, cerrar el juego, etc.
   - Listo. :P 
 - **Opción B**
-  - Con el juego cerrado, descarga el **[mpstatsCompressed](https://1drv.ms/u/s!Am3nxN4tD1nimEsgG9cvqEZGrCjs?e=B1qBku)** y ponlo en `t6r\player\dw\########` reemplazando al que tenés.
+  - Con el juego cerrado, descarga el [PlutoT6-UA-5.zip](../../PlutoT6/raw/master/PlutoT6/PlutoT6-UA-5.zip) (5 Clases en Total) o [PlutoT6-UA-10.zip](../../PlutoT6/raw/master/PlutoT6/PlutoT6-UA-10.zip) (10 Clases en Total) y extrae todo en `%LOCALAPPDATA%\Plutonium\storage\demonware\18397\user`.
     - Cuidado, tus clases personalizadas serán eliminadas y te tocará volverlas a hacer.
-  - En la misma carpeta, elimina el `mpClassSets` y `mpdatabk0000`.
-  - Listo, ahora tendrás lo mismo que la **Opción A** sumado a que todas las armas tendrán todos los camuflajes desbloqueados (como el Oro y Diamante).
-    - Esto se basa en el tema [How to get Diamond Camo in PlutoT6](https://forum.plutonium.pw/topic/5/tutorial-how-to-get-diamond-camo-in-plutot6) ([Wayback Machine](https://web.archive.org/web/20200819144659if_/https://forum.plutonium.pw/topic/5/obsolete-how-to-get-diamond-camo-in-plutot6) - [Archive](https://archive.is/vDzu8))
-    - Para el **Zombis** solo hay esto: [Shotgun Rank/Max Bank/All Perma-Perks](https://forum.plutonium.pw/topic/56/release-shotgun-rank-max-bank-all-perma-perks) ([Wayback Machine](https://web.archive.org/web/20200819145021if_/https://forum.plutonium.pw/topic/56/release-shotgun-rank-max-bank-all-perma-perks) - [Archive](https://archive.is/KF2wP))
-
-
-## ¿Cómo puedo desbloquear los camuflajes o usar los camuflajes del DLC 2?
-- **Aviso**
-  - Los camuflajes del **DLC2** / **DDC 2** no están disponibles [vía menú](https://i.imgur.com/5DjZEmE.png).
-  - No uses programas externos para editar PlutoT6, dado que correrás riesgo de ser expulsado permanentemente de todo PlutoT6.
-  - Este método puede que no sirva en el futuro, además que desconozco de qué tan estable sea.
-- **Opción A**
-  - Espera a que **PlutoT6** implemente dicha opción y listo. :P 
-- **Opción B**
-  - Puedes usar [Redacted](https://redacted.se/) para editar tus clases y luego moverlas a PlutoT6.
-    - 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [Steam + PlutoT6 + Redacted : Juega a Black Ops 2 usando una sola copia del juego! - YouTube](https://www.youtube.com/watch?v=y07YEvs9Mn0)
-    - Para los que tienen el juego base (y vienen de Steam), con la particularidad de que tendrás Steam, PlutoT6 y Redacted por separado.
-      - El vídeo perfecto para los que quieran probar varios proyectos sin crear distintas copias del juego base, especialmente porque Redacted modifica archivos del juego base y podría causarte problemas.
-  - En **PlutoT6** ve a `t6r\player\dw\########` y en **Redacted** ve a `Plugins\OpenNetStorage\Userfiles`.
-  - Copia tu `mpstatsCompressed` para pegarlo en `6FB26EA8.Redacted`.
-  - Inicia **Redacted**, pon **CONECTADO** -> **PARTIDA PÚBLICA** -> **CREAR UNA CLASE** y ponte a editar las clases para ponerle el camuflaje que vos quieras.
-    - Una vez finalizado todo, cierra el juego.
-  - Copia tu `6FB26EA8.Redacted` para pegarlo en `mpstatsCompressed`.
-  - Inicia **PlutoT6** y verás que tienes los camuflajes que pusiste en **Redacted**.
-    - Esto se basa en el tema [How to get DLC 2 Camo in PlutoT6](https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6)  ([Wayback Machine](https://web.archive.org/web/20200819145346if_/https://forum.awog.at/topic/101/how-to-get-dlc-2-diamond-camo-in-plutot6) - [Archive](https://archive.is/vaA93)).
-
-```
-     Redacted     -> PlutoT6
-59AE1FF3.Redacted -> mpClassSets
-6FB26EA8.Redacted -> mpstatsCompressed
-88B789C5.Redacted -> zmdatabk0000
-B4DAB91C.Redacted -> zmstatsCompressed
-D94AE16D.Redacted -> publicProfile
-FFFB90E1.Redacted -> mpdatabk0000
-```
-
+  - En la misma carpeta, elimina `mpClassSets`, `mpdatabk0000` y `zmdatabk0000`.
+    - Si es que los tienes, claro.
+  - Listo, si todo va bien, tendrás prácticamente todo (especialmente en el MP).
+    - Puede que tengas que conectarte desde el menú **[CONECTADO](https://gfycat.com/immaculaterealisticalpaca)** (si no lo haces, tendrás **Error de interfaz 58339** en cuanto te conectes al servidor)...al menos con el `PlutoT6-UA-10.zip`.
+    - Todo esto se basa en mi tema [[Tutorial] Migrate old profile + Unlock all (MP and ZM)](https://forum.plutonium.pw/topic/3160/tutorial-migrate-old-profile-unlock-all-mp-and-zm).
 
 ## ¿Cómo puedo conservar / borrar mis estadísticas y demás datos de perfil?
-- Conserva / borra la carpeta `t6r\player`.
-  - Si solo te interesan las estadísticas, conserva / borra la carpeta `t6r\player\dw`.
-    - Ten en cuenta que puedes pasar de tener `t6r\player\dw\124B9774` a `t6r\player\dw\013A8663` (o sea que tendrás que renombrar tu carpeta vieja a la nueva, o mover su contenido a la nueva).
+- Conserva / borra la carpeta `player` donde tienes el juego.
+  - Esto contiene tu configuración de gráficos, sonido, controles, etc.
+- Conserva / borra la carpeta `%LOCALAPPDATA%\Plutonium\storage\demonware\18397\user`.
+  - Esto contiene tus estadísticas, clases personalizadas, etc.
 
+## ¿Cómo puedo migrar mi perfil viejo de la r372 a la nueva versión?
+- Con todo cerrado, ve a `C:\Juegos\CoD BO II\t6r\player`, copia todo (excepto `user.name` y `dw`) y pegalo en `C:\Juegos\CoD BO II\player`.
+  - Por favor usa tu cabeza: si el juego está en otro lugar, ve a ese lugar.
+- Ve a `C:\Juegos\CoD BO II\t6r\player\dw\########`, copia todo y pegalo en `%LOCALAPPDATA%\Plutonium\storage\demonware\18397\user`.
+  - Lo mismo que antes, usa tu cabeza. Si no tienes la carpeta `user`, créala.
+- Listo, inicia Plutonium y todo debería de funcionar.
+  - Si tienes un error de que tus estadísticas están corruptas o algo, repite el proceso pero en `.\18397\user` elimina estos archivos tras haberlos pegado: `mpClassSets`, `mpdatabk0000` y `zmdatabk0000`.
 
 ## ¿Cómo vuelvo a abrir el menú de PlutoT6?
-- Vuelve a la pantalla principal (si no lo estas), y pulsa <kbd>ESC</kbd>.
+- Pulsa la tecla <kbd>F10</kbd> o <kbd>Inicio</kbd>.
 
 ## ¿Cómo puedo unirme a un servidor protegido con contraseña?
-- Tienes que [abrir la consola](#c%C3%B3mo-puedo-abrir-la-consola) y escribir `password XXX` antes de conectarte al servidor.
+- Tienes que [abrir la consola](../wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-abrir-la-consola) y escribir `password XXX` antes de conectarte al servidor.
   - Por ejemplo: `password SRA` o `password "SJ SRA"`
+
+## Mi pregunta no aparece aquí
+- Puedes darle una mirada a mi [Repositorio / Wiki de la R372](../../PlutoT6/tree/master/Archivado), quizás algo sea similar a la versión actual y te puede dar una idea.
+- La otra, y mejor opción, es que revises el [Foro / Discord de Plutonium](../../PlutoT6#enlaces-de-plutonium).
+  - Incluso puedes hacer tu pregunta aquí, no olvides de mirar en donde la vas a hacer y, en caso de que no haya un lugar regional, hacerla en Inglés.

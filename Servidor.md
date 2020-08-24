@@ -4,8 +4,8 @@
 - Una copia del **[Call of Duty: Black Ops II](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)**.
   - Los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlcs) no son obligatorios, a menos que quieras jugar algo de un DLC.
     - Puedes optar por el **[Dedicated Server Edition](../wiki/Servidor#optimizar-servidor)** que trae lo justo y necesario.
-- Permitir `t6rmp.exe` y `t6rzm.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
-- Permitir `t6r.dll` en el **Windows Defender** (y en cualquier otro Antivirus que tengas en uso).
+- Permitir `plutonium.exe`, `plutonium-bootstrapper-win32.exe` y `plutonium-launcher-win32.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
+  - Quizás debas permitir esos mismos archivos en el **Windows Defender** (y en cualquier otro Antivirus que tengas en uso).
 - Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=25)
   - Bastante útil para cuando debas editar los archivos archivos `.bat` y `.cfg` de más abajo.
 - Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=27).
@@ -15,27 +15,29 @@
 ### Aviso
 - 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [PlutoT6 : Crea un Servidor Dedicado en Black Ops 2 - YouTube](https://www.youtube.com/watch?v=_KTxqJ6jrKs)
   - El vídeo explica como crear un Servidor Dedicado en el Modo Zombis y Multijugador.
+  - ⚠️ Lee la descripción y usa la cabeza porque el vídeo se hizo para la [R372](../../PlutoT6/tree/master/Archivado), pero eso no significa que todo el vídeo es obsoleto.
 - PlutoT6 no edita tus archivos del juego, así que puedes [tener el juego de Steam y PlutoT6 en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-usar-plutot6-en-la-misma-carpeta-que-mi-juego-de-steam) y no preocuparte por algún tipo de ban.
   - Aunque no es recomendado que tengas Cliente y Servidor en la misma carpeta.
 - Revisá **[qué puertos](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)** debes abrir.
   - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a **4977**, por ejemplo) o tendrás un conflicto entre ambos.
-- También te puede interesar leer: [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor) - [Loading Custom GSC Scripts on Dedicated Servers](https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts) ([Wayback Machine](https://web.archive.org/web/20200819143139if_/https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts) - [Archive](https://archive.is/U1HMk))
+- También te puede interesar leer: [¿Por qué no puedo ver mi propio servidor?](../wiki/Preguntas-Frecuentes#por-qué-no-puedo-ver-mi-propio-servidor) - [Loading Custom GSC Scripts on Dedicated Servers](https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts)
 
 ## Proceso de Instalación
 1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plutot6)**.
     - Quizás debas instalar manualmente el **[Visual C++ Redistributable 2010](https://www.microsoft.com/en-US/download/details.aspx?id=5555)** (`vcredist_x86.exe`) y **[DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109)** (`DXSETUP.exe`) desde la carpeta `Redist`.
-2. Descarga **[PlutoT6](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6)** y **[PlutoT6-R372-DS-CFG.7z](https://github.com/SoyRA/PlutoT6/raw/master/Archivado/R372/PlutoT6-R372-DS-CFG.7z)**, muévelos a la carpeta del juego base (`\steamapps\common\Call of Duty Black Ops II`).
-3. Ponte a leer la parte de **[Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)**.
-4. Listo, ahora te toca iniciar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` tras haber configurado todo.
+2. Descarga **[Plutonium Updater](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-plutot6)** y **[PlutoT6-DS-CFG.zip](../../PlutoT6/blob/master/PlutoT6/PlutoT6-DS-CFG.zip)**, muévelos a la carpeta del juego base (`\steamapps\common\Call of Duty Black Ops II`).
+3. Inicia el `PU-Updater.bat` para que se instale / actualice PlutoT6.
+4. Ponte a leer la parte de **[Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)**.
+5. Listo, ahora te toca iniciar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` tras haber configurado todo.
 
 ## Configuración del Servidor Dedicado
 - Editar el `Start-Zombies-Dedicated-Server.bat` o `Start-Multiplayer-Dedicated-Server.bat` a gusto.
+  - No olvides de crear una "Server Key", y que el nombre que pongas en la misma será el nombre que tenga tu servidor.
 - Editar el `ZM-Dedicated-Server.cfg` o `MP-Dedicated-Server.cfg` que se encuentra en la carpeta `t6r\data` a gusto.
   - Algunas opciones solo toman efecto si las pones en el modo de juego, lee lo que dice la CFG.
-  - Puedes encontrar más comandos en [Gmzorz](https://gmzorz.com/bo2dvars.html).
+  - Puedes encontrar más comandos en [Gmzorz](https://gmzorz.com/bo2dvars.html) y `\storage\t6\dvars.json`.
 - Puedes eliminar algunos archivos para ahorrar bastante espacio, y al mismo tiempo mejorar el servidor (dado que usará lo justo y necesario), lee la parte de [Optimizar Servidor](../wiki/Servidor#Optimizar-Servidor) para más información.
   - Obviamente, no podrás jugar si eliminas todo eso...así que puedes crear una copia de tu juego para usarla como servidor.
-
 
 ## Optimizar Servidor
 - Optimizar el servidor para un mejor rendimiento, desde una mayor estabilidad, menos tiempo de carga y consumo, hasta algunas (posibles) mejoras de conexión.
@@ -52,11 +54,11 @@
       - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWPVA1Lc4YFChJ9ghKUtv70B0vhr9HukXcGncVChpQv9jg?e=LJ0jVe) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EXR0jy1djtdNrRhK97rMJAEBB7dBbar4T-_P7ut4SrTZvQ?e=MIp9Vr) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbaHZ7iCU-ZBgOkpG600F7sBgP84c037i_PS1FYHnAVS8Q?e=KBSAac)
         - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/EiTx2LBRtEBMlXtXrJvTdRcBg2vlqBvBBq2BtgivJ4CM_g?e=78iPBB).
 ```
-t6rmp.exe
-t6rzm.exe
+plutonium.exe
+PU-Updater.bat
 Start-Multiplayer-Dedicated-Server.bat
 Start-Zombies-Dedicated-Server.bat
-t6r\data --> Eliminar todo en esta carpeta, excepto los .cfg, dw y gamesettings
+t6r\*
 zone\all\code_post_gfx_mp.ff
 zone\all\code_post_gfx_zm.ff
 zone\all\code_pre_gfx_mp.ff
@@ -170,7 +172,7 @@ binkw32.dll
 
 ## Paso #02: Comprimir archivos
 - Bastante útil si vas a habilitar los **logs**, dado que pueden llegar a ocupar algunos GB.
-- Haz click derecho a la carpeta `t6r\data`, dale a **Propiedades**, selecciona la pestaña **General** y luego **Opciones avanzadas...**
+- Haz click derecho a la carpeta `t6r\data\logs`, dale a **Propiedades**, selecciona la pestaña **General** y luego **Opciones avanzadas...**
 - Selecciona **Comprimir contenido para ahorrar espacio en disco**, haz click en **Aceptar** y nuevamente en **Aceptar**.
 - Elige **Aplicar cambios a esta carpeta y a todas las subcarpetas y archivos** y luego haz click en **Aceptar**.
 - Listo. :P 
