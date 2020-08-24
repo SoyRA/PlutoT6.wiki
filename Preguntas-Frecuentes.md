@@ -101,7 +101,7 @@
   - Es posible jugar con Internet, abriendo puertos, etc.
     - No estás forzado a jugar en una LAN real al usar este modo.
 - **Cliente**
-  - Asumiendo que el `plutonium.exe` o `plutonium-launcher-win32.exe` no funcionan cuando no hay conexión, deberás descargar mi [PU.bat](XXX) y moverlo a `%LOCALAPPDATA%\Plutonium`.
+  - Asumiendo que el `plutonium.exe` o `plutonium-launcher-win32.exe` no funcionan cuando no hay conexión, deberás descargar mi [PU.bat](../../PlutoT6/raw/master/PlutoT6/PU.bat) y moverlo a `%LOCALAPPDATA%\Plutonium`.
   - Edita el `PU.bat` para poner la carpeta donde tengas el juego base y el nombre que quieras tener.
   - Inicia el `PU.bat`, escribe el número de lo que quieras iniciar y luego pulsa <kbd>Entrar</kbd>.
 - **Servidor**
