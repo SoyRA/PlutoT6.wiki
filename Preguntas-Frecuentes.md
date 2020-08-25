@@ -1,7 +1,7 @@
 ## ¿Donde puedo descargar la última versión de PlutoT6?
 - Debes descargar el **[Plutonium Updater](http://cdn.plutonium.pw/updater/plutonium.exe)** y luego iniciarlo, así se descargará el **Plutonium Launcher** y **PlutoT6**.
   - Recuerda que debes crearte una cuenta en el **[Foro de Plutonium](../../PlutoT6#enlaces-de-plutonium)** y verificarla con el correo que te llegará (revisa Spam y otras carpetas, aunque puede que no llegue al instante) si es que quieres jugar **En Línea** / **Online**.
-    - Quizás te guste leer [¿Donde se instala todo? ¿Donde puedo encontrar el plutonium.exe y otros archivos?](../wiki/Preguntas-Frecuentes#donde-se-instala-todo-donde-puedo-encontrar-el-plutoniumexe-y-otros-archivos)
+    - Quizás te guste leer [¿Donde se instala todo? ¿Donde puedo encontrar el plutonium.exe y otros archivos?](../wiki/Preguntas-Frecuentes#donde-se-instala-todo-donde-puedo-encontrar-el-plutoniumexe-y-otros-archivos) y [¿Cómo puedo jugar Sin Internet / Offline?](https://github.com/SoyRA/PlutoT6/wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-jugar-sin-internet--offline)
 
 ## ¿Qué versiones del juego puedo usar para jugar por PlutoT6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/202970/).
@@ -14,16 +14,16 @@
     - Los DLC están completos solamente en Inglés y Ruso (o sea que si lo bajas en Español, los DLC no tendrán ciertos textos, audios, etc.).
   - [Google Drive](https://drive.google.com/file/d/1285e701fTRqrTj8_thKkHcB4XLjZ5AKL/view) | Español - ZM + MP + DLC + PlutoT6
     - [Mirror 1](https://drive.google.com/file/d/1SZ9m2z47lKSlYRUei2BmW5lFFc8O_uO_/view) - [Mirror 2](https://drive.google.com/file/d/1SwY0KwepRHx4ant-gWzkXnSeRsujzLpR/view) - [Mirror 3](https://drive.google.com/file/d/1xGQHjbSlHUUTN9HlJxcGOI3VRfM95qYw/view)
-  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EaL3LOtWqwlNsHR7gOGgrVYBxOMrCBLEUqkHAaFOfxS7mg?e=6FoWoE) | Español - ZM + MP + DLC + PlutoT6
-    - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbDTSmD4uyFDi9poZUTMKsAB46mw2pq4pxpTIZC3AsjMIA?e=yr19h2) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EeqtHXb-PcdGqI5HTyytQSgBzl-uK6LlJjFxXFrO2JXn6Q?e=2c1llP) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdoZbaIB-vBJq9G1eWwKk3UBKHDSpLUVMoCbtLa-aVnU4Q?e=hk34dI)
-      - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/El_pskbyRuVGlgFy3H1_w-EBrG6uI1GFjpNFmHJQEO9-cw?e=CGYFyg).
+  - [OneDrive](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/EZcIEwiuD8RHstGBn1_Z-CgByVrgRuPPP7coTS8_LuAfHQ) | Español - ZM + MP + DLC + PlutoT6
+    - [Mirror 1](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/EWiGzHgRQ6dHkWoipMKzt0EBSqqUwSs9AftMH8V1hlEmGw) - [Mirror 2](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/ERQhSP7gAFdLvn_D0yXyTCQBZPu51hdT-qq-zyjcAq5j5g) - [Mirror 3](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/EcqM7y-BuydPgHr18pBQy70BIiFRnncmGqd3FtHEfvU9eQ)
+      - ¿Algún archivo corrupto? revisa [este enlace](https://hii9w-my.sharepoint.com/:f:/g/personal/pzca7qyg_od_wulel_com/EvLJOxeDfwxKge3Vo4cmOcoBvycFGh4eWriSsMB7axFlCQ).
   - [Google Drive](https://drive.google.com/file/d/1j5xS011wOEWkEAO4h6zNkNXxoyNo-dye/view) | Español - SP + Crack
     - [Mirror 1](https://drive.google.com/file/d/1KeBFQw9a1nSdNn4mnXOZiFnc1zxPHJGT/view) - [Mirror 2](https://drive.google.com/file/d/12o9ggUAycSaW3Tr3NFnPGPcjNCF--2a5/view) - [Mirror 3](https://drive.google.com/file/d/1t4zdjDpH4mIP0qojYUko3PFw6Jt4suc2/view)
       - Compatible con el enlace de arriba (Español - ZM + MP), dado que los archivos a reemplazar son iguales (y viceversa).
-  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbXsuEO5UJFPgrUJ7Lsnvr0BPB0L__vw1LwxuVDF3Klk4g?e=4iOHUG) | Español - SP + Crack
-    - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EbAJb0f4pv5Pu7yhW4xzTxABtrEeYnK4HrAgZqSdrmUN0A?e=IVyl2O) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EcWvuBdQSTRBgvC7cv-ehioB98Jdh6z19m_Gj-fkrSOHbQ?e=fy0hks) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EeMfolLDpp5KkC6Fd2gazVAB4tKFhUrONT5ZTLuKH4onTA?e=69sQvb)
+  - [OneDrive](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/Ec3oPF6wwMJFhpMe93J7GOoBPlkQH-fVbq-q-3wzRQs64w) | Español - SP + Crack
+    - [Mirror 1](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/EfcOGwNtLEdFmnUZTWGfxkkBoEXDHlVKw76TNcHS4noa4g) - [Mirror 2](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/EdSxbpYuIyJBrfEWweWes-kBR8i5N6ClzDpJEL8ME2ghWg) - [Mirror 3](https://hii9w-my.sharepoint.com/:u:/g/personal/pzca7qyg_od_wulel_com/EdbCkE5oFNxEl7ih5afrK7kBhxtqwTbRMROtnkEn7jjqVw)
       - Compatible con el enlace de arriba (Español - ZM + MP), dado que los archivos a reemplazar son iguales (y viceversa).
-        - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/Es6l0ccgXghCta5JjC_EWiIBWASfwWq8NjqwDZx5tyTKBQ?e=jer2Iw).
+        - ¿Algún archivo corrupto? revisa [este enlace](https://hii9w-my.sharepoint.com/:f:/g/personal/pzca7qyg_od_wulel_com/ErEGYzbLF91NivTBxRc2b3gB3IjvbduoH4CYRHCsKsyy6A).
 
 ## ¿Qué idiomas soporta PlutoT6?
 - Todos los idiomas son soportados mientras sean de la última versión de Steam.
@@ -113,7 +113,8 @@
   - Jugando con 4 o menos, no pasará nada.
 
 ## ¿Puedo usar BOTS en servidores dedicados?
-- No, dado que crashean el servidor.
+- Nativamente, parece ser que no (porque te dirá `You cannot spawn bots on a dedicated server without initializing the botsystem.`).
+  - Pero quizás creando algún [mod / script](https://forum.plutonium.pw/topic/10/tutorial-loading-custom-gsc-scripts) te permita usarlos sin problema (asumiendo que nadie hizo un mod / script y lo compartió en el foro, claro).
 
 ## Quiero crear una clase ¿en donde la debo hacer?
 - Los **Servidores Dedicados** utilizan las clases que hayas creado en **PARTIDA PÚBLICA**.
